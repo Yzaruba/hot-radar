@@ -1,8 +1,8 @@
 {
   "asin": "B0HC753Q29",
-  "error_code": "no_reviews_rendered",
-  "expires_at": "2026-12-06T10:59:24Z",
-  "fetched_at": "2026-11-29T10:59:24Z",
+  "error_code": "bot_check_page",
+  "expires_at": "2026-12-07T12:19:54Z",
+  "fetched_at": "2026-11-30T12:19:54Z",
   "provider": "amazon_page",
   "rating": null,
   "sample_count": 0,

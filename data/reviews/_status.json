@@ -7,128 +7,128 @@
   },
   "processed": [
     {
-      "asin": "B0HHDQSGNG",
+      "asin": "B0H8Q61H1F",
+      "error": "bot_check_page",
+      "sample": 0,
+      "status": "unavailable"
+    },
+    {
+      "asin": "B0HBPH28V3",
+      "error": "bot_check_page",
+      "sample": 0,
+      "status": "unavailable"
+    },
+    {
+      "asin": "B00930R7TA",
       "error": "no_reviews_rendered",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0H51TZRMM",
-      "error": "no_reviews_rendered",
+      "asin": "B0GLTMHFVB",
+      "error": "bot_check_page",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0H4HPNBVH",
-      "error": "no_reviews_rendered",
-      "sample": 0,
-      "status": "unavailable"
-    },
-    {
-      "asin": "B0HHN9DT2W",
-      "error": "no_reviews_rendered",
-      "sample": 0,
-      "status": "unavailable"
-    },
-    {
-      "asin": "B0HN1ZTBWB",
+      "asin": "B0HMVS1ZGL",
       "error": "no_reviews_rendered",
       "sample": 0,
       "status": "unavailable"
     },
     {
       "asin": "B0HQ761T1X",
-      "error": "no_reviews_rendered",
+      "error": "bot_check_page",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B07BC44JFC",
-      "error": "no_reviews_rendered",
+      "asin": "B0GLTJVTDV",
+      "error": "bot_check_page",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0G3YM8J19",
-      "error": "no_reviews_rendered",
+      "asin": "B0HQ4L14HX",
+      "error": "bot_check_page",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0HMGH9S8Z",
-      "error": "no_reviews_rendered",
+      "asin": "B0BFP4VZCP",
+      "error": "bot_check_page",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0HJ95JL6Z",
-      "error": "no_reviews_rendered",
+      "asin": "B0060OUV5Y",
+      "error": "bot_check_page",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0GW11SK19",
-      "error": "no_reviews_rendered",
+      "asin": "B0HDPQ7R4Y",
+      "error": "bot_check_page",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B093R78QKY",
-      "error": "no_reviews_rendered",
+      "asin": "B09B8V1LZ3",
+      "error": "bot_check_page",
+      "sample": 0,
+      "status": "unavailable"
+    },
+    {
+      "asin": "B0CR55LY1F",
+      "error": "bot_check_page",
+      "sample": 0,
+      "status": "unavailable"
+    },
+    {
+      "asin": "B0H3CS8JYH",
+      "error": "bot_check_page",
+      "sample": 0,
+      "status": "unavailable"
+    },
+    {
+      "asin": "B07WG18RLT",
+      "error": "bot_check_page",
       "sample": 0,
       "status": "unavailable"
     },
     {
       "asin": "B0HC753Q29",
-      "error": "no_reviews_rendered",
-      "sample": 0,
-      "status": "unavailable"
-    },
-    {
-      "asin": "B0HQ79D5VB",
-      "error": "no_reviews_rendered",
+      "error": "bot_check_page",
       "sample": 0,
       "status": "unavailable"
     },
     {
       "asin": "B0HFRRN273",
-      "error": "no_reviews_rendered",
+      "error": "bot_check_page",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0HKV1D3ZW",
-      "error": "no_reviews_rendered",
+      "asin": "B08D9RNB1D",
+      "error": "bot_check_page",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0HG35FV7Y",
-      "error": "no_reviews_rendered",
+      "asin": "B0HP9HQNWB",
+      "error": "bot_check_page",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0GVVJZDQV",
-      "error": "no_reviews_rendered",
-      "sample": 0,
-      "status": "unavailable"
-    },
-    {
-      "asin": "B0DYK1ZH2D",
-      "error": "no_reviews_rendered",
-      "sample": 0,
-      "status": "unavailable"
-    },
-    {
-      "asin": "B0FQFB8FMG",
-      "error": "no_reviews_rendered",
+      "asin": "B0GJ77VMZK",
+      "error": "bot_check_page",
       "sample": 0,
       "status": "unavailable"
     }
   ],
   "provider": "amazon_page",
   "requested": 20,
-  "run_at": "2026-11-29T10:59:24Z",
+  "run_at": "2026-11-30T12:19:54Z",
   "skipped_fresh_cache": 0
 }
