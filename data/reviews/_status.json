@@ -7,26 +7,32 @@
   },
   "processed": [
     {
-      "asin": "B0H8Q61H1F",
-      "error": "bot_check_page",
-      "sample": 0,
-      "status": "unavailable"
-    },
-    {
-      "asin": "B0HBPH28V3",
-      "error": "bot_check_page",
-      "sample": 0,
-      "status": "unavailable"
-    },
-    {
-      "asin": "B00930R7TA",
+      "asin": "B0HLH31Z5K",
       "error": "no_reviews_rendered",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0GLTMHFVB",
-      "error": "bot_check_page",
+      "asin": "B0G8HNQRL2",
+      "error": "no_reviews_rendered",
+      "sample": 0,
+      "status": "unavailable"
+    },
+    {
+      "asin": "B0H1NWMJ59",
+      "error": "no_reviews_rendered",
+      "sample": 0,
+      "status": "unavailable"
+    },
+    {
+      "asin": "B0GYZZ5268",
+      "error": "no_reviews_rendered",
+      "sample": 0,
+      "status": "unavailable"
+    },
+    {
+      "asin": "B0H1XYQB6S",
+      "error": "no_reviews_rendered",
       "sample": 0,
       "status": "unavailable"
     },
@@ -37,98 +43,92 @@
       "status": "unavailable"
     },
     {
-      "asin": "B0HQ761T1X",
-      "error": "bot_check_page",
+      "asin": "B0HDTBYBH2",
+      "error": "no_reviews_rendered",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0GLTJVTDV",
-      "error": "bot_check_page",
+      "asin": "B0HMQXZGS1",
+      "error": "no_reviews_rendered",
+      "sample": 0,
+      "status": "unavailable"
+    },
+    {
+      "asin": "B0GX4T18J1",
+      "error": "no_reviews_rendered",
       "sample": 0,
       "status": "unavailable"
     },
     {
       "asin": "B0HQ4L14HX",
-      "error": "bot_check_page",
+      "error": "no_reviews_rendered",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0BFP4VZCP",
-      "error": "bot_check_page",
+      "asin": "B0HN1LMBRT",
+      "error": "no_reviews_rendered",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0060OUV5Y",
-      "error": "bot_check_page",
+      "asin": "B0H42QZ8BW",
+      "error": "no_reviews_rendered",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0HDPQ7R4Y",
-      "error": "bot_check_page",
+      "asin": "B0HKX1PZKB",
+      "error": "no_reviews_rendered",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B09B8V1LZ3",
-      "error": "bot_check_page",
+      "asin": "B0HHHWSVJH",
+      "error": "no_reviews_rendered",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0CR55LY1F",
-      "error": "bot_check_page",
+      "asin": "B0725WFLMB",
+      "error": "no_reviews_rendered",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0H3CS8JYH",
-      "error": "bot_check_page",
+      "asin": "B08HDJC2JF",
+      "error": "no_reviews_rendered",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B07WG18RLT",
-      "error": "bot_check_page",
+      "asin": "B0HJ26W4HK",
+      "error": "no_reviews_rendered",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0HC753Q29",
-      "error": "bot_check_page",
+      "asin": "B0HRFKHCDH",
+      "error": "no_reviews_rendered",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B0HFRRN273",
-      "error": "bot_check_page",
+      "asin": "B0H13873C7",
+      "error": "no_reviews_rendered",
       "sample": 0,
       "status": "unavailable"
     },
     {
-      "asin": "B08D9RNB1D",
-      "error": "bot_check_page",
-      "sample": 0,
-      "status": "unavailable"
-    },
-    {
-      "asin": "B0HP9HQNWB",
-      "error": "bot_check_page",
-      "sample": 0,
-      "status": "unavailable"
-    },
-    {
-      "asin": "B0GJ77VMZK",
-      "error": "bot_check_page",
+      "asin": "B0HR4LLR7Q",
+      "error": "no_reviews_rendered",
       "sample": 0,
       "status": "unavailable"
     }
   ],
   "provider": "amazon_page",
   "requested": 20,
-  "run_at": "2026-11-30T12:19:54Z",
+  "run_at": "2026-12-01T19:55:13Z",
   "skipped_fresh_cache": 0
 }
