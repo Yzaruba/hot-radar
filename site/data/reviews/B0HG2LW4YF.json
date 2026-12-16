@@ -1,8 +1,8 @@
 {
   "asin": "B0HG2LW4YF",
-  "error_code": "bot_check_page",
-  "expires_at": "2026-12-05T10:53:41Z",
-  "fetched_at": "2026-11-28T10:53:41Z",
+  "error_code": "no_reviews_rendered",
+  "expires_at": "2026-12-23T13:44:47Z",
+  "fetched_at": "2026-12-16T13:44:47Z",
   "provider": "amazon_page",
   "rating": null,
   "sample_count": 0,
