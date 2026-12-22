@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-22T00:40:03Z",
+  "generated_at": "2026-12-22T14:08:14Z",
   "hashtags": [
     {
       "curve": [
-        0.0,
         100.0,
-        48.1,
-        45.1,
-        45.0,
-        40.2,
-        47.4
+        13.3,
+        8.2,
+        7.9,
+        0.0,
+        12.0,
+        17.4
       ],
       "keyword_zh": "银宫",
       "name": "silverpalace",
-      "posts": 103190,
+      "posts": 104725,
       "rank": 1,
       "url_1688": "https://m.1688.com/offer_search/-D2F8B9AC.html",
       "zh": "银宫"
@@ -21,16 +21,16 @@
     {
       "curve": [
         0.0,
-        79.6,
         100.0,
-        96.2,
-        94.0,
-        92.1,
-        93.5
+        81.5,
+        70.6,
+        61.4,
+        68.3,
+        64.6
       ],
       "keyword_zh": "直播变现",
       "name": "livemonetization",
-      "posts": 28181,
+      "posts": 32336,
       "rank": 2,
       "url_1688": "https://m.1688.com/offer_search/-D6B1B2A5B1E4CFD6.html",
       "zh": "直播变现"
@@ -38,101 +38,101 @@
     {
       "curve": [
         0.0,
-        72.7,
         100.0,
-        94.5,
-        92.9,
-        92.5,
-        96.0
+        79.8,
+        74.1,
+        72.7,
+        85.3,
+        83.3
       ],
       "keyword_zh": "零英雄",
       "name": "zerotohero",
-      "posts": 18323,
+      "posts": 21202,
       "rank": 3,
       "url_1688": "https://m.1688.com/offer_search/-C1E3D3A2D0DB.html",
       "zh": "零英雄"
     },
     {
       "curve": [
-        4.2,
+        0.0,
+        100.0,
+        83.2,
+        78.9,
+        82.0,
+        82.3,
+        90.6
+      ],
+      "keyword_zh": "生活可以轻松",
+      "name": "livecanbeeasy",
+      "posts": 12113,
+      "rank": 4,
+      "url_1688": "https://m.1688.com/offer_search/-C9FABBEEBFC9D2D4C7E1CBC9.html",
+      "zh": "生活可以轻松"
+    },
+    {
+      "curve": [
         0.0,
         65.1,
         100.0,
         89.0,
         69.8,
-        54.5
+        54.5,
+        43.8
       ],
       "keyword_zh": "巴基尔文",
       "name": "buckyirving",
-      "posts": 11308,
-      "rank": 4,
+      "posts": 11597,
+      "rank": 5,
       "url_1688": "https://m.1688.com/offer_search/-B0CDBBF9B6FBCEC4.html",
       "zh": "巴基尔文"
     },
     {
       "curve": [
         0.0,
-        83.8,
+        25.1,
+        60.8,
+        83.2,
         100.0,
-        97.3,
-        96.6,
-        97.1,
-        97.1
+        79.6,
+        76.3
       ],
-      "keyword_zh": "生活可以轻松",
-      "name": "livecanbeeasy",
-      "posts": 10328,
-      "rank": 5,
-      "url_1688": "https://m.1688.com/offer_search/-C9FABBEEBFC9D2D4C7E1CBC9.html",
-      "zh": "生活可以轻松"
-    },
-    {
-      "curve": [
-        100.0,
-        97.9,
-        77.4,
-        55.4,
-        41.7,
-        14.6,
-        0.0
-      ],
-      "keyword_zh": "凯登菲特勒",
-      "name": "kaidenfitterer",
-      "posts": 6702,
+      "keyword_zh": "hpva意识",
+      "name": "hpvawareness",
+      "posts": 6806,
       "rank": 6,
-      "url_1688": "https://m.1688.com/offer_search/-BFADB5C7B7C6CCD8C0D5.html",
-      "zh": "凯登菲特勒"
+      "url_1688": "https://m.1688.com/offer_search/-68707661D2E2CAB6.html",
+      "zh": "hpva意识"
     },
     {
       "curve": [
-        6.1,
-        55.5,
+        59.6,
         100.0,
-        73.9,
-        15.7,
-        0.0,
-        14.6
+        76.4,
+        23.6,
+        9.3,
+        22.6,
+        0.0
       ],
       "keyword_zh": "特穆发现",
       "name": "temufinds",
-      "posts": 6645,
+      "posts": 6545,
       "rank": 7,
       "url_1688": "https://m.1688.com/offer_search/-CCD8C4C2B7A2CFD6.html",
       "zh": "特穆发现"
     },
     {
       "curve": [
-        0.0,
-        59.9,
-        74.3,
-        77.8,
-        74.4,
+        30.8,
+        55.6,
+        61.6,
+        55.8,
         100.0,
-        74.1
+        55.2,
+        0.0
       ],
       "keyword_zh": "精神周刊",
       "name": "spiritweek",
-      "posts": 5846,
+      "posts": 5895,
       "rank": 8,
       "url_1688": "https://m.1688.com/offer_search/-BEABC9F1D6DCBFAF.html",
       "zh": "精神周刊"
@@ -140,84 +140,84 @@
     {
       "curve": [
         0.0,
-        13.2,
-        35.0,
-        66.0,
-        85.4,
+        12.9,
+        97.0,
         100.0,
-        82.3
-      ],
-      "keyword_zh": "hpva意识",
-      "name": "hpvawareness",
-      "posts": 5606,
-      "rank": 9,
-      "url_1688": "https://m.1688.com/offer_search/-68707661D2E2CAB6.html",
-      "zh": "hpva意识"
-    },
-    {
-      "curve": [
-        0.0,
-        3.6,
-        16.0,
-        97.1,
-        100.0,
-        66.8,
-        39.0
+        65.6,
+        36.8,
+        51.4
       ],
       "keyword_zh": "牙科骗局",
       "name": "dentalscam",
-      "posts": 5316,
-      "rank": 10,
+      "posts": 5704,
+      "rank": 9,
       "url_1688": "https://m.1688.com/offer_search/-D1C0BFC6C6ADBED6.html",
       "zh": "牙科骗局"
     },
     {
       "curve": [
         0.0,
-        13.2,
-        21.7,
-        96.7,
+        9.7,
+        96.2,
         100.0,
-        67.5,
-        45.9
+        62.5,
+        37.7,
+        44.7
       ],
       "keyword_zh": "牙齿美白技巧",
       "name": "teethwhiteninghacks",
-      "posts": 5249,
-      "rank": 11,
+      "posts": 5542,
+      "rank": 10,
       "url_1688": "https://m.1688.com/offer_search/-D1C0B3DDC3C0B0D7BCBCC7C9.html",
       "zh": "牙齿美白技巧"
     },
     {
       "curve": [
         0.0,
-        13.3,
-        21.8,
-        96.4,
+        9.8,
+        95.8,
         100.0,
-        66.6,
-        45.6
+        61.5,
+        37.2,
+        48.1
       ],
       "keyword_zh": "卫生员提示",
       "name": "hygienisttips",
-      "posts": 5040,
-      "rank": 12,
+      "posts": 5402,
+      "rank": 11,
       "url_1688": "https://m.1688.com/offer_search/-CEC0C9FAD4B1CCE1CABE.html",
       "zh": "卫生员提示"
     },
     {
       "curve": [
         0.0,
-        32.4,
-        56.9,
-        82.4,
-        95.7,
-        92.4,
+        19.1,
+        55.7,
+        84.7,
+        100.0,
+        85.8,
+        80.9
+      ],
+      "keyword_zh": "HPV",
+      "name": "hpv",
+      "posts": 5333,
+      "rank": 12,
+      "url_1688": "https://m.1688.com/offer_search/-485056.html",
+      "zh": "HPV"
+    },
+    {
+      "curve": [
+        0.0,
+        30.2,
+        61.5,
+        77.8,
+        73.8,
+        83.2,
         100.0
       ],
       "keyword_zh": "情人节礼物",
       "name": "valentinesdaygift",
-      "posts": 4602,
+      "posts": 5265,
       "rank": 13,
       "url_1688": "https://m.1688.com/offer_search/-C7E9C8CBBDDAC0F1CEEF.html",
       "zh": "情人节礼物"
@@ -225,254 +225,254 @@
     {
       "curve": [
         0.0,
-        16.0,
-        2.3,
-        66.0,
+        28.1,
+        89.4,
+        87.8,
+        90.2,
         100.0,
-        50.8,
-        28.1
-      ],
-      "keyword_zh": "路怒症",
-      "name": "roadrage",
-      "posts": 4580,
-      "rank": 14,
-      "url_1688": "https://m.1688.com/offer_search/-C2B7C5ADD6A2.html",
-      "zh": "路怒症"
-    },
-    {
-      "curve": [
-        0.0,
-        21.4,
-        36.4,
-        65.2,
-        88.0,
-        100.0,
-        88.8
-      ],
-      "keyword_zh": "HPV",
-      "name": "hpv",
-      "posts": 4339,
-      "rank": 15,
-      "url_1688": "https://m.1688.com/offer_search/-485056.html",
-      "zh": "HPV"
-    },
-    {
-      "curve": [
-        0.0,
-        10.6,
-        35.8,
-        90.5,
-        89.1,
-        91.2,
-        100.0
+        87.5
       ],
       "keyword_zh": "圣诞大餐",
       "name": "christmasmealdeals",
-      "posts": 4024,
-      "rank": 16,
+      "posts": 4956,
+      "rank": 14,
       "url_1688": "https://m.1688.com/offer_search/-CAA5B5AEB4F3B2CD.html",
       "zh": "圣诞大餐"
     },
     {
       "curve": [
         0.0,
-        17.5,
-        41.9,
-        70.3,
-        88.6,
+        29.6,
+        64.1,
+        86.2,
         100.0,
-        81.0
+        77.0,
+        73.1
       ],
       "keyword_zh": "宫颈癌",
       "name": "cervicalcancer",
-      "posts": 4011,
-      "rank": 17,
+      "posts": 4750,
+      "rank": 15,
       "url_1688": "https://m.1688.com/offer_search/-B9ACBEB1B0A9.html",
       "zh": "宫颈癌"
     },
     {
       "curve": [
         0.0,
-        23.0,
-        32.0,
-        70.6,
+        11.6,
+        61.8,
         100.0,
-        86.0,
-        79.9
+        81.8,
+        73.8,
+        44.1
       ],
       "keyword_zh": "怀孕生活",
       "name": "pregnancylife",
-      "posts": 3936,
-      "rank": 18,
+      "posts": 4223,
+      "rank": 16,
       "url_1688": "https://m.1688.com/offer_search/-BBB3D4D0C9FABBEE.html",
       "zh": "怀孕生活"
     },
     {
       "curve": [
-        0.0,
-        0.0,
-        84.6,
-        89.0,
-        100.0,
-        94.7,
-        91.9
-      ],
-      "keyword_zh": "怀孕烦恼",
-      "name": "pregnancywoes",
-      "posts": 3479,
-      "rank": 19,
-      "url_1688": "https://m.1688.com/offer_search/-BBB3D4D0B7B3C4D5.html",
-      "zh": "怀孕烦恼"
-    },
-    {
-      "curve": [
-        46.2,
         49.3,
         38.7,
         0.0,
         34.3,
         89.3,
-        100.0
+        100.0,
+        90.7
       ],
       "keyword_zh": "罗布洛克斯包裹",
       "name": "robloxwrapped",
-      "posts": 3073,
-      "rank": 20,
+      "posts": 3963,
+      "rank": 17,
       "url_1688": "https://m.1688.com/offer_search/-C2DEB2BCC2E5BFCBCBB9B0FCB9FC.html",
       "zh": "罗布洛克斯包裹"
     },
     {
       "curve": [
         0.0,
-        79.4,
-        100.0,
-        61.2,
-        59.1,
-        27.0,
-        32.5
-      ],
-      "keyword_zh": "旅行包裹",
-      "name": "travelwrapped",
-      "posts": 2867,
-      "rank": 21,
-      "url_1688": "https://m.1688.com/offer_search/-C2C3D0D0B0FCB9FC.html",
-      "zh": "旅行包裹"
-    },
-    {
-      "curve": [
-        0.0,
-        100.0,
-        76.8,
-        68.6,
-        68.8,
-        71.5,
-        90.9
-      ],
-      "keyword_zh": "银宫游戏",
-      "name": "silverpalacegame",
-      "posts": 2799,
-      "rank": 22,
-      "url_1688": "https://m.1688.com/offer_search/-D2F8B9ACD3CECFB7.html",
-      "zh": "银宫游戏"
-    },
-    {
-      "curve": [
-        0.0,
-        0.0,
         26.3,
         31.3,
         36.7,
         91.4,
-        100.0
+        100.0,
+        95.1
       ],
       "keyword_zh": "罗布乐克斯重播",
       "name": "robloxreplay",
-      "posts": 2678,
-      "rank": 23,
+      "posts": 3733,
+      "rank": 18,
       "url_1688": "https://m.1688.com/offer_search/-C2DEB2BCC0D6BFCBCBB9D6D8B2A5.html",
       "zh": "罗布乐克斯重播"
     },
     {
       "curve": [
         0.0,
-        60.9,
+        84.6,
+        89.0,
         100.0,
-        81.2,
-        64.9,
-        50.3,
-        51.3
+        94.7,
+        91.9,
+        79.6
+      ],
+      "keyword_zh": "怀孕烦恼",
+      "name": "pregnancywoes",
+      "posts": 3631,
+      "rank": 19,
+      "url_1688": "https://m.1688.com/offer_search/-BBB3D4D0B7B3C4D5.html",
+      "zh": "怀孕烦恼"
+    },
+    {
+      "curve": [
+        100.0,
+        26.0,
+        0.0,
+        0.5,
+        9.2,
+        71.0,
+        87.2
+      ],
+      "keyword_zh": "银宫游戏",
+      "name": "silverpalacegame",
+      "posts": 3110,
+      "rank": 20,
+      "url_1688": "https://m.1688.com/offer_search/-D2F8B9ACD3CECFB7.html",
+      "zh": "银宫游戏"
+    },
+    {
+      "curve": [
+        41.5,
+        100.0,
+        71.8,
+        47.4,
+        25.5,
+        27.0,
+        0.0
       ],
       "keyword_zh": "蛀牙问题",
       "name": "cavityproblems",
-      "posts": 2560,
-      "rank": 24,
+      "posts": 2584,
+      "rank": 21,
       "url_1688": "https://m.1688.com/offer_search/-D6FBD1C0CECACCE2.html",
       "zh": "蛀牙问题"
     },
     {
       "curve": [
+        4.0,
         0.0,
-        40.4,
+        20.6,
+        86.7,
+        100.0,
+        88.2,
+        79.2
+      ],
+      "keyword_zh": "动物世界",
+      "name": "animalworld",
+      "posts": 2473,
+      "rank": 22,
+      "url_1688": "https://m.1688.com/offer_search/-B6AFCEEFCAC0BDE7.html",
+      "zh": "动物世界"
+    },
+    {
+      "curve": [
+        26.7,
         99.7,
         100.0,
         99.8,
-        95.9,
-        50.4
+        94.9,
+        39.0,
+        0.0
       ],
       "keyword_zh": "科帕德尔雷",
       "name": "copadelrey",
-      "posts": 2372,
-      "rank": 25,
+      "posts": 2376,
+      "rank": 23,
       "url_1688": "https://m.1688.com/offer_search/-BFC6C5C1B5C2B6FBC0D7.html",
       "zh": "科帕德尔雷"
     },
     {
       "curve": [
+        14.6,
+        60.4,
+        93.6,
         100.0,
-        75.2,
-        29.4,
-        37.2,
-        26.6,
-        0.0,
-        38.1
-      ],
-      "keyword_zh": "霍托托克",
-      "name": "howtotok",
-      "posts": 2229,
-      "rank": 26,
-      "url_1688": "https://m.1688.com/offer_search/-BBF4CDD0CDD0BFCB.html",
-      "zh": "霍托托克"
-    },
-    {
-      "curve": [
-        0.0,
-        50.5,
-        77.1,
-        96.3,
-        100.0,
-        89.9,
-        67.3
+        82.6,
+        43.5,
+        0.0
       ],
       "keyword_zh": "MFC",
       "name": "mfc",
-      "posts": 1966,
-      "rank": 27,
+      "posts": 2020,
+      "rank": 24,
       "url_1688": "https://m.1688.com/offer_search/-4D4643.html",
       "zh": "MFC"
     },
     {
       "curve": [
-        8.6,
-        97.1,
+        0.0,
+        3.3,
+        10.1,
+        33.7,
         100.0,
-        66.3,
-        87.2,
-        38.3,
+        78.4,
+        31.0
+      ],
+      "keyword_zh": "2022年世界杯",
+      "name": "worldcup2022",
+      "posts": 1970,
+      "rank": 25,
+      "url_1688": "https://m.1688.com/offer_search/-32303232C4EACAC0BDE7B1AD.html",
+      "zh": "2022年世界杯"
+    },
+    {
+      "curve": [
+        10.6,
+        0.0,
+        8.8,
+        30.9,
+        87.0,
+        99.6,
+        100.0
+      ],
+      "keyword_zh": "海绵蛋糕",
+      "name": "spongecake",
+      "posts": 1733,
+      "rank": 26,
+      "url_1688": "https://m.1688.com/offer_search/-BAA3C3E0B5B0B8E2.html",
+      "zh": "海绵蛋糕"
+    },
+    {
+      "curve": [
+        0.0,
+        6.7,
+        12.3,
+        34.7,
+        100.0,
+        71.4,
+        37.8
+      ],
+      "keyword_zh": "睡衣日",
+      "name": "pajamaday",
+      "posts": 1519,
+      "rank": 27,
+      "url_1688": "https://m.1688.com/offer_search/-CBAFD2C2C8D5.html",
+      "zh": "睡衣日"
+    },
+    {
+      "curve": [
+        97.6,
+        100.0,
+        72.0,
+        89.4,
+        48.7,
+        16.9,
         0.0
       ],
       "keyword_zh": "第一场雪",
       "name": "firstsnowfall",
-      "posts": 1560,
+      "posts": 1503,
       "rank": 28,
       "url_1688": "https://m.1688.com/offer_search/-B5DAD2BBB3A1D1A9.html",
       "zh": "第一场雪"
@@ -480,288 +480,288 @@
     {
       "curve": [
         0.0,
-        37.1,
-        41.3,
-        44.8,
-        58.9,
-        100.0,
-        82.0
-      ],
-      "keyword_zh": "睡衣日",
-      "name": "pajamaday",
-      "posts": 1480,
-      "rank": 29,
-      "url_1688": "https://m.1688.com/offer_search/-CBAFD2C2C8D5.html",
-      "zh": "睡衣日"
-    },
-    {
-      "curve": [
-        2.2,
-        0.0,
-        10.9,
-        5.0,
-        97.8,
-        98.8,
+        24.0,
+        32.4,
+        23.3,
+        52.2,
+        86.0,
         100.0
       ],
-      "keyword_zh": "动物时刻",
-      "name": "animalmoments",
-      "posts": 1318,
-      "rank": 30,
-      "url_1688": "https://m.1688.com/offer_search/-B6AFCEEFCAB1BFCC.html",
-      "zh": "动物时刻"
+      "keyword_zh": "金字塔",
+      "name": "pyramid",
+      "posts": 1494,
+      "rank": 29,
+      "url_1688": "https://m.1688.com/offer_search/-BDF0D7D6CBFE.html",
+      "zh": "金字塔"
     },
     {
       "curve": [
-        9.6,
         0.0,
-        40.3,
-        19.4,
-        82.7,
-        96.5,
+        38.8,
+        18.7,
+        79.7,
+        92.9,
+        96.3,
         100.0
       ],
       "keyword_zh": "农家女",
       "name": "farmgirl",
-      "posts": 1157,
-      "rank": 31,
+      "posts": 1403,
+      "rank": 30,
       "url_1688": "https://m.1688.com/offer_search/-C5A9BCD2C5AE.html",
       "zh": "农家女"
     },
     {
       "curve": [
-        100.0,
-        85.9,
-        49.7,
-        71.0,
         0.0,
-        92.3,
-        3.6
+        41.1,
+        43.5,
+        69.2,
+        83.2,
+        100.0,
+        94.0
+      ],
+      "keyword_zh": "科尔德",
+      "name": "kord",
+      "posts": 1185,
+      "rank": 31,
+      "url_1688": "https://m.1688.com/offer_search/-BFC6B6FBB5C2.html",
+      "zh": "科尔德"
+    },
+    {
+      "curve": [
+        93.1,
+        53.9,
+        76.9,
+        0.0,
+        100.0,
+        3.9,
+        84.0
       ],
       "keyword_zh": "洗涤",
       "name": "washing",
-      "posts": 1102,
+      "posts": 1169,
       "rank": 32,
       "url_1688": "https://m.1688.com/offer_search/-CFB4B5D3.html",
       "zh": "洗涤"
     },
     {
       "curve": [
+        39.1,
         0.0,
-        6.8,
-        37.1,
-        62.9,
-        43.7,
-        71.1,
-        100.0
-      ],
-      "keyword_zh": "葡萄",
-      "name": "grapes",
-      "posts": 1096,
-      "rank": 33,
-      "url_1688": "https://m.1688.com/offer_search/-C6CFCCD1.html",
-      "zh": "葡萄"
-    },
-    {
-      "curve": [
-        0.0,
-        47.1,
-        13.2,
-        52.9,
-        90.1,
+        45.7,
+        88.5,
         100.0,
-        75.8
+        72.1,
+        61.6
       ],
       "keyword_zh": "阿斯特拉",
       "name": "astra",
-      "posts": 1094,
-      "rank": 34,
+      "posts": 1141,
+      "rank": 33,
       "url_1688": "https://m.1688.com/offer_search/-B0A2CBB9CCD8C0AD.html",
       "zh": "阿斯特拉"
     },
     {
       "curve": [
+        4.3,
         0.0,
-        44.2,
-        35.6,
-        36.2,
+        17.9,
+        48.1,
+        85.8,
+        94.0,
+        100.0
+      ],
+      "keyword_zh": "滴滴",
+      "name": "didi",
+      "posts": 1028,
+      "rank": 34,
+      "url_1688": "https://m.1688.com/offer_search/-B5CEB5CE.html",
+      "zh": "滴滴"
+    },
+    {
+      "curve": [
+        59.6,
+        53.4,
+        53.8,
         100.0,
-        63.2,
-        8.3
+        73.4,
+        33.6,
+        0.0
       ],
       "keyword_zh": "圣诞节节目",
       "name": "christmasprogram",
-      "posts": 983,
+      "posts": 971,
       "rank": 35,
       "url_1688": "https://m.1688.com/offer_search/-CAA5B5AEBDDABDDAC4BF.html",
       "zh": "圣诞节节目"
     },
     {
       "curve": [
-        0.0,
-        55.8,
+        67.4,
+        78.5,
+        90.9,
+        65.9,
+        18.9,
         100.0,
-        91.0,
-        98.0,
-        92.8,
-        71.0
-      ],
-      "keyword_zh": "塞斯西亚",
-      "name": "сессия",
-      "posts": 870,
-      "rank": 36,
-      "url_1688": "https://m.1688.com/offer_search/-C8FBCBB9CEF7D1C7.html",
-      "zh": "塞斯西亚"
-    },
-    {
-      "curve": [
-        100.0,
-        57.4,
-        70.6,
-        85.3,
-        55.7,
-        0.0,
-        96.1
+        0.0
       ],
       "keyword_zh": "老猫",
       "name": "seniorcat",
-      "posts": 833,
-      "rank": 37,
+      "posts": 819,
+      "rank": 36,
       "url_1688": "https://m.1688.com/offer_search/-C0CFC3A8.html",
       "zh": "老猫"
     },
     {
       "curve": [
-        28.4,
-        4.6,
+        19.6,
         0.0,
-        19.1,
-        51.2,
-        91.3,
+        22.2,
+        34.4,
+        55.6,
+        93.8,
         100.0
       ],
-      "keyword_zh": "滴滴",
-      "name": "didi",
-      "posts": 828,
-      "rank": 38,
-      "url_1688": "https://m.1688.com/offer_search/-B5CEB5CE.html",
-      "zh": "滴滴"
+      "keyword_zh": "录音机",
+      "name": "recorder",
+      "posts": 796,
+      "rank": 37,
+      "url_1688": "https://m.1688.com/offer_search/-C2BCD2F4BBFA.html",
+      "zh": "录音机"
     },
     {
       "curve": [
-        0.0,
-        34.0,
-        45.5,
-        64.0,
+        34.2,
+        45.6,
+        64.1,
         84.3,
         100.0,
-        45.2
+        45.3,
+        0.0
       ],
       "keyword_zh": "老师欣赏",
       "name": "teacherappreciation",
-      "posts": 757,
-      "rank": 39,
+      "posts": 763,
+      "rank": 38,
       "url_1688": "https://m.1688.com/offer_search/-C0CFCAA6D0C0C9CD.html",
       "zh": "老师欣赏"
     },
     {
       "curve": [
-        24.7,
         0.0,
-        58.2,
-        21.1,
-        41.9,
-        100.0,
-        81.6
+        56.1,
+        20.4,
+        40.4,
+        96.4,
+        78.7,
+        100.0
       ],
       "keyword_zh": "诺基亚",
       "name": "nokia",
-      "posts": 625,
-      "rank": 40,
+      "posts": 751,
+      "rank": 39,
       "url_1688": "https://m.1688.com/offer_search/-C5B5BBF9D1C7.html",
       "zh": "诺基亚"
     },
     {
       "curve": [
-        21.2,
-        0.0,
-        6.3,
-        85.2,
-        78.9,
+        11.5,
+        40.8,
         100.0,
-        29.9
+        65.3,
+        55.5,
+        43.7,
+        0.0
       ],
-      "keyword_zh": "冬季舒适",
-      "name": "wintercomfort",
-      "posts": 594,
-      "rank": 41,
-      "url_1688": "https://m.1688.com/offer_search/-B6ACBCBECAE6CACA.html",
-      "zh": "冬季舒适"
+      "keyword_zh": "大学录取",
+      "name": "collegeacceptance",
+      "posts": 673,
+      "rank": 40,
+      "url_1688": "https://m.1688.com/offer_search/-B4F3D1A7C2BCC8A1.html",
+      "zh": "大学录取"
     },
     {
       "curve": [
+        53.7,
+        69.3,
+        27.1,
+        49.9,
+        77.8,
         0.0,
-        55.7,
-        69.1,
-        73.8,
-        93.1,
+        100.0
+      ],
+      "keyword_zh": "沃尔玛清仓",
+      "name": "walmartclearance",
+      "posts": 620,
+      "rank": 41,
+      "url_1688": "https://m.1688.com/offer_search/-CED6B6FBC2EAC7E5B2D6.html",
+      "zh": "沃尔玛清仓"
+    },
+    {
+      "curve": [
+        3.7,
+        32.9,
+        43.0,
+        85.1,
         100.0,
-        54.0
+        0.0,
+        5.2
       ],
       "keyword_zh": "舒适的客厅",
       "name": "cozylivingroom",
-      "posts": 569,
+      "posts": 593,
       "rank": 42,
       "url_1688": "https://m.1688.com/offer_search/-CAE6CACAB5C4BFCDCCFC.html",
       "zh": "舒适的客厅"
     },
     {
       "curve": [
-        72.3,
+        39.9,
+        43.7,
+        91.1,
+        87.3,
         100.0,
-        59.7,
-        31.0,
-        21.4,
-        0.0,
-        6.9
+        57.9,
+        0.0
       ],
-      "keyword_zh": "每周重置",
-      "name": "weeklyreset",
-      "posts": 558,
+      "keyword_zh": "冬季舒适",
+      "name": "wintercomfort",
+      "posts": 590,
       "rank": 43,
-      "url_1688": "https://m.1688.com/offer_search/-C3BFD6DCD6D8D6C3.html",
-      "zh": "每周重置"
+      "url_1688": "https://m.1688.com/offer_search/-B6ACBCBECAE6CACA.html",
+      "zh": "冬季舒适"
     },
     {
       "curve": [
-        0.0,
         100.0,
-        82.0,
-        60.4,
-        85.3,
-        75.1,
-        52.7
+        66.8,
+        27.1,
+        72.9,
+        54.1,
+        12.9,
+        0.0
       ],
       "keyword_zh": "圣诞花",
       "name": "christmasflowers",
-      "posts": 553,
+      "posts": 575,
       "rank": 44,
       "url_1688": "https://m.1688.com/offer_search/-CAA5B5AEBBA8.html",
       "zh": "圣诞花"
     },
     {
       "curve": [
-        25.2,
         74.1,
         0.0,
         59.2,
         43.5,
         58.1,
-        100.0
+        100.0,
+        61.3
       ],
       "keyword_zh": "树屋",
       "name": "treehouse",
-      "posts": 525,
+      "posts": 526,
       "rank": 45,
       "url_1688": "https://m.1688.com/offer_search/-CAF7CEDD.html",
       "zh": "树屋"
