@@ -1,8 +1,8 @@
 {
   "data_changed": true,
-  "duplicate_count": 72,
-  "duration_seconds": 346.3,
-  "finished_at": "2026-12-23T06:11:04Z",
+  "duplicate_count": 73,
+  "duration_seconds": 270.1,
+  "finished_at": "2026-12-23T13:58:34Z",
   "force": false,
   "fresh_pairs": [
     "bestsellers:anime",
@@ -24,12 +24,12 @@
     "new-releases:sports",
     "new-releases:toys"
   ],
-  "product_count": 768,
-  "run_id": "51262126247",
+  "product_count": 767,
+  "run_id": "51348829178",
   "skipped_reason": null,
-  "source_commit": "00f155a25f1781adfd62a4cf702cd6db7213ecbe",
+  "source_commit": "1166a887d938aeca2e798f4afd622bd8ccb14b65",
   "stale_pairs": [],
-  "started_at": "2026-12-23T06:05:18Z",
+  "started_at": "2026-12-23T13:54:04Z",
   "trigger": "schedule",
-  "unique_asin_count": 768
+  "unique_asin_count": 767
 }
