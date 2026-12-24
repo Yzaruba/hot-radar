@@ -1,0 +1,5276 @@
+{
+  "items": [
+    {
+      "asin": "B08JHCVHTY",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 11.99,
+      "rank": 1
+    },
+    {
+      "asin": "B0GJTXVN9Z",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 78.99,
+      "rank": 2
+    },
+    {
+      "asin": "B0FQFB8FMG",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 199.0,
+      "rank": 3
+    },
+    {
+      "asin": "B0DCH8VDXF",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 19.0,
+      "rank": 4
+    },
+    {
+      "asin": "B0HJB69GJL",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 99.99,
+      "rank": 5
+    },
+    {
+      "asin": "B0BFC7WQ6R",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 44.99,
+      "rank": 6
+    },
+    {
+      "asin": "B0DXXYS4BJ",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 7
+    },
+    {
+      "asin": "B0DJGDC3BD",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 17.99,
+      "rank": 8
+    },
+    {
+      "asin": "B0D6SX8VLQ",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 49.99,
+      "rank": 9
+    },
+    {
+      "asin": "B00EB4ADQW",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 14.99,
+      "rank": 10
+    },
+    {
+      "asin": "B0C8PR4W22",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 149.95,
+      "rank": 11
+    },
+    {
+      "asin": "B0D63657GY",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 14.99,
+      "rank": 12
+    },
+    {
+      "asin": "B0CTP56C5R",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 49.95,
+      "rank": 13
+    },
+    {
+      "asin": "B0HCVX8XHV",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 22.99,
+      "rank": 14
+    },
+    {
+      "asin": "B0F7Z4QZTT",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 39.99,
+      "rank": 15
+    },
+    {
+      "asin": "B0GRKC9NJP",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 10.0,
+      "rank": 16
+    },
+    {
+      "asin": "B0GHTD6Q5C",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 169.99,
+      "rank": 17
+    },
+    {
+      "asin": "B0DN45YMP6",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 18
+    },
+    {
+      "asin": "B0C3HCD34R",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 44.99,
+      "rank": 19
+    },
+    {
+      "asin": "B0HJ9ZXCSD",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 329.0,
+      "rank": 20
+    },
+    {
+      "asin": "B0FXJ9PGSJ",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 149.99,
+      "rank": 21
+    },
+    {
+      "asin": "B0DDZN76T9",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 19.99,
+      "rank": 22
+    },
+    {
+      "asin": "B0CZPLV566",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 99.95,
+      "rank": 23
+    },
+    {
+      "asin": "B08KZ8GXK8",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 130.04,
+      "rank": 24
+    },
+    {
+      "asin": "B0GHYJ7BS9",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 39.95,
+      "rank": 25
+    },
+    {
+      "asin": "B0BRKPVZB4",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 24.99,
+      "rank": 26
+    },
+    {
+      "asin": "B0D637HK8Q",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 19.99,
+      "rank": 27
+    },
+    {
+      "asin": "B0C6W3D4RM",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 21.99,
+      "rank": 28
+    },
+    {
+      "asin": "B0FPCJF1H2",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 6.99,
+      "rank": 29
+    },
+    {
+      "asin": "B01KBEOL5E",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 15.61,
+      "rank": 30
+    },
+    {
+      "asin": "B0HJ9ZNRKT",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 31
+    },
+    {
+      "asin": "B09PDLBFKY",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 32
+    },
+    {
+      "asin": "B0D2HKCMBP",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 33
+    },
+    {
+      "asin": "B0FLB3D1M9",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 34
+    },
+    {
+      "asin": "B09Z6Q2MLC",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 35
+    },
+    {
+      "asin": "B08264XHCZ",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 36
+    },
+    {
+      "asin": "B0CRTR3PMF",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 37
+    },
+    {
+      "asin": "B0H7YX328P",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 38
+    },
+    {
+      "asin": "B0CGVSKR1G",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 39
+    },
+    {
+      "asin": "B0C6DXY5KC",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 40
+    },
+    {
+      "asin": "B08R6S1M1K",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 41
+    },
+    {
+      "asin": "B09LYF2ST7",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 42
+    },
+    {
+      "asin": "B092J8LPWR",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 43
+    },
+    {
+      "asin": "B0BTCZ2RR9",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 44
+    },
+    {
+      "asin": "B0FXN2JWST",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 45
+    },
+    {
+      "asin": "B0CQF6T2K1",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 46
+    },
+    {
+      "asin": "B0CXGXT6W8",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 47
+    },
+    {
+      "asin": "B0CTNWBT1Z",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 48
+    },
+    {
+      "asin": "B0BWDWNH5G",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 49
+    },
+    {
+      "asin": "B00TP1C1UC",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 50
+    },
+    {
+      "asin": "B0DZ254SSR",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 13.99,
+      "rank": 51
+    },
+    {
+      "asin": "B0CLLTPW3H",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 9.99,
+      "rank": 52
+    },
+    {
+      "asin": "B07FW3GTXB",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 8.99,
+      "rank": 53
+    },
+    {
+      "asin": "B0DN2ZCZX6",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 54
+    },
+    {
+      "asin": "B0GR6FHGXX",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 629.0,
+      "rank": 55
+    },
+    {
+      "asin": "B0DMV3BMGP",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 56
+    },
+    {
+      "asin": "B08C72V1LB",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 79.99,
+      "rank": 57
+    },
+    {
+      "asin": "B0GYHG5Z97",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 9.99,
+      "rank": 58
+    },
+    {
+      "asin": "B09DT48V16",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 29.99,
+      "rank": 59
+    },
+    {
+      "asin": "B0CFPP8C33",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 179.99,
+      "rank": 60
+    },
+    {
+      "asin": "B01MTB55WH",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 29.99,
+      "rank": 61
+    },
+    {
+      "asin": "B0FVXMHHRP",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 199.99,
+      "rank": 62
+    },
+    {
+      "asin": "B0FD44PTYN",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 39.99,
+      "rank": 63
+    },
+    {
+      "asin": "B08PJ7JMQM",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 39.95,
+      "rank": 64
+    },
+    {
+      "asin": "B0BQPNMXQV",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 29.95,
+      "rank": 65
+    },
+    {
+      "asin": "B0B8PD95K3",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 99.99,
+      "rank": 66
+    },
+    {
+      "asin": "B07N3WYLKZ",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 42.99,
+      "rank": 67
+    },
+    {
+      "asin": "B0DT2344N3",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 179.95,
+      "rank": 68
+    },
+    {
+      "asin": "B0DFWRY3KQ",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 7.98,
+      "rank": 69
+    },
+    {
+      "asin": "B0B3R6YW2J",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 29.99,
+      "rank": 70
+    },
+    {
+      "asin": "B0BP7JJWHC",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 32.99,
+      "rank": 71
+    },
+    {
+      "asin": "B0GHY4PR3N",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 29.95,
+      "rank": 72
+    },
+    {
+      "asin": "B09FT58QQP",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 14.99,
+      "rank": 73
+    },
+    {
+      "asin": "B07QK2SPP7",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 69.95,
+      "rank": 74
+    },
+    {
+      "asin": "B00SFSU53G",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 34.19,
+      "rank": 75
+    },
+    {
+      "asin": "B081RJ8DW1",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 84.99,
+      "rank": 76
+    },
+    {
+      "asin": "B0H3QZGR16",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 49.99,
+      "rank": 77
+    },
+    {
+      "asin": "B0B7B6KLH3",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 9.97,
+      "rank": 78
+    },
+    {
+      "asin": "B0HV1YGZQ6",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 20.98,
+      "rank": 79
+    },
+    {
+      "asin": "B0GR1JTFP8",
+      "category": "electronics",
+      "list": "bestsellers",
+      "price": 999.0,
+      "rank": 80
+    },
+    {
+      "asin": "B0DZ75TN5F",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 81
+    },
+    {
+      "asin": "B0FLB55GZY",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 82
+    },
+    {
+      "asin": "B0HLDJS9LV",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 83
+    },
+    {
+      "asin": "B0D6WD2QSQ",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 84
+    },
+    {
+      "asin": "B0DF55G2PR",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 85
+    },
+    {
+      "asin": "B0HFB8JYK3",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 86
+    },
+    {
+      "asin": "B09SG2Q23M",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 87
+    },
+    {
+      "asin": "B0GGD6KSR8",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 88
+    },
+    {
+      "asin": "B0FZF9BG95",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 89
+    },
+    {
+      "asin": "B0HVZG6LSF",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 90
+    },
+    {
+      "asin": "B09ZRN1N3Z",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 91
+    },
+    {
+      "asin": "B0GXW9C8QC",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 92
+    },
+    {
+      "asin": "B0CX1FRR27",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 93
+    },
+    {
+      "asin": "B09B8V1LZ3",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 94
+    },
+    {
+      "asin": "B0HJSW1G3J",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 95
+    },
+    {
+      "asin": "B0BQS9Y69G",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 96
+    },
+    {
+      "asin": "B0DZHR44J9",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 97
+    },
+    {
+      "asin": "B0F5K4PCTX",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 98
+    },
+    {
+      "asin": "B0FRPDXJYC",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 99
+    },
+    {
+      "asin": "B0FVFTY4CG",
+      "category": "electronics",
+      "list": "bestsellers",
+      "rank": 100
+    },
+    {
+      "asin": "B0HJB69GJL",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 99.99,
+      "rank": 1
+    },
+    {
+      "asin": "B0HCVX8XHV",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 22.99,
+      "rank": 2
+    },
+    {
+      "asin": "B0GHTD6Q5C",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 169.99,
+      "rank": 3
+    },
+    {
+      "asin": "B0HJ9ZXCSD",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 329.0,
+      "rank": 4
+    },
+    {
+      "asin": "B0FXJ9PGSJ",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 149.99,
+      "rank": 5
+    },
+    {
+      "asin": "B0HJ9ZNRKT",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 179.0,
+      "rank": 6
+    },
+    {
+      "asin": "B0FLB3D1M9",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 129.99,
+      "rank": 7
+    },
+    {
+      "asin": "B0FXN2JWST",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 49.99,
+      "rank": 8
+    },
+    {
+      "asin": "B0H3QZGR16",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 49.99,
+      "rank": 9
+    },
+    {
+      "asin": "B0HV1YGZQ6",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 20.98,
+      "rank": 10
+    },
+    {
+      "asin": "B0FLB55GZY",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 129.99,
+      "rank": 11
+    },
+    {
+      "asin": "B0HLDJS9LV",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 34.99,
+      "rank": 12
+    },
+    {
+      "asin": "B0HFB8JYK3",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 38.0,
+      "rank": 13
+    },
+    {
+      "asin": "B0HVZG6LSF",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 23.98,
+      "rank": 14
+    },
+    {
+      "asin": "B0GXW9C8QC",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 219.0,
+      "rank": 15
+    },
+    {
+      "asin": "B0HJSW1G3J",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 23.74,
+      "rank": 16
+    },
+    {
+      "asin": "B0FRPDXJYC",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 99.99,
+      "rank": 17
+    },
+    {
+      "asin": "B0DN6WM2HF",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 219.99,
+      "rank": 18
+    },
+    {
+      "asin": "B0G4XRP464",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 59.99,
+      "rank": 19
+    },
+    {
+      "asin": "B0HFB8N519",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 178.0,
+      "rank": 20
+    },
+    {
+      "asin": "B0F44PWZGD",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 129.99,
+      "rank": 21
+    },
+    {
+      "asin": "B0HJGJFW56",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 17.99,
+      "rank": 22
+    },
+    {
+      "asin": "B0HDZWB5BK",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 9.98,
+      "rank": 23
+    },
+    {
+      "asin": "B0H5KF3BX6",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 9.99,
+      "rank": 24
+    },
+    {
+      "asin": "B0HTV4T83T",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 89.99,
+      "rank": 25
+    },
+    {
+      "asin": "B0HPKHYG43",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 18.99,
+      "rank": 26
+    },
+    {
+      "asin": "B0HQ6189YS",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 19.97,
+      "rank": 27
+    },
+    {
+      "asin": "B0HFB6FS8K",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 98.0,
+      "rank": 28
+    },
+    {
+      "asin": "B0HSLGBQYK",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 20.99,
+      "rank": 29
+    },
+    {
+      "asin": "B0H7HSSYG7",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 99.95,
+      "rank": 30
+    },
+    {
+      "asin": "B0HMQRXP85",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 31
+    },
+    {
+      "asin": "B0HJFZWSN2",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 32
+    },
+    {
+      "asin": "B0H631GNWF",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 33
+    },
+    {
+      "asin": "B0HKT8MPG7",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 34
+    },
+    {
+      "asin": "B0HDV2Q1DX",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 35
+    },
+    {
+      "asin": "B0H2G9SHF3",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 36
+    },
+    {
+      "asin": "B0HJ65LY31",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 37
+    },
+    {
+      "asin": "B0HR51TK1B",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 38
+    },
+    {
+      "asin": "B0H3VKYRYV",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 39
+    },
+    {
+      "asin": "B0HRXNJW68",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 40
+    },
+    {
+      "asin": "B0HN6VH9JX",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 41
+    },
+    {
+      "asin": "B0H62WBVQN",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 42
+    },
+    {
+      "asin": "B0HBZPBVQJ",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 43
+    },
+    {
+      "asin": "B0H4W5CKS6",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 44
+    },
+    {
+      "asin": "B0GV621HD7",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 45
+    },
+    {
+      "asin": "B0HGY325D1",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 46
+    },
+    {
+      "asin": "B0HR1CXSJ8",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 47
+    },
+    {
+      "asin": "B0H9RSNF6Z",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 48
+    },
+    {
+      "asin": "B0HCN61KX2",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 49
+    },
+    {
+      "asin": "B0HF8PYLWS",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 50
+    },
+    {
+      "asin": "B0HMX7SYSN",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 59.0,
+      "rank": 51
+    },
+    {
+      "asin": "B0HJM1G7GX",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 89.99,
+      "rank": 52
+    },
+    {
+      "asin": "B0HML9N48W",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 39.99,
+      "rank": 53
+    },
+    {
+      "asin": "B0HNC98YFP",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 19.97,
+      "rank": 54
+    },
+    {
+      "asin": "B0G7MJPQP7",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 94.99,
+      "rank": 55
+    },
+    {
+      "asin": "B0HGTVVVJW",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 89.99,
+      "rank": 56
+    },
+    {
+      "asin": "B0GHT54CVN",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 319.99,
+      "rank": 57
+    },
+    {
+      "asin": "B0HGQG2BCB",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 13.99,
+      "rank": 58
+    },
+    {
+      "asin": "B0H1DGNYK2",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 339.99,
+      "rank": 59
+    },
+    {
+      "asin": "B0HBPXY395",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 529.0,
+      "rank": 60
+    },
+    {
+      "asin": "B0GPS3YMYL",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 74.99,
+      "rank": 61
+    },
+    {
+      "asin": "B0HKJR9RVH",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 39.99,
+      "rank": 62
+    },
+    {
+      "asin": "B0HJ93KYKW",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 9.49,
+      "rank": 63
+    },
+    {
+      "asin": "B0GFQ62TWM",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 49.99,
+      "rank": 64
+    },
+    {
+      "asin": "B0HTTR8WY9",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 32.99,
+      "rank": 65
+    },
+    {
+      "asin": "B0H6FPNTFM",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 99.0,
+      "rank": 66
+    },
+    {
+      "asin": "B0HVCP3GDB",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 59.99,
+      "rank": 67
+    },
+    {
+      "asin": "B0HLTFB5K1",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 29.99,
+      "rank": 68
+    },
+    {
+      "asin": "B0H7WN9N17",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 359.99,
+      "rank": 69
+    },
+    {
+      "asin": "B0G7M62MFZ",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 149.99,
+      "rank": 70
+    },
+    {
+      "asin": "B0HNZ7PNF9",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 7.99,
+      "rank": 71
+    },
+    {
+      "asin": "B0HGGJZ92H",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 779.0,
+      "rank": 72
+    },
+    {
+      "asin": "B0HT64HQ3P",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 59.99,
+      "rank": 73
+    },
+    {
+      "asin": "B0GVF4NB7P",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 29.99,
+      "rank": 74
+    },
+    {
+      "asin": "B0HCGNTDT5",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 134.99,
+      "rank": 75
+    },
+    {
+      "asin": "B0HT44SFGJ",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 69.99,
+      "rank": 76
+    },
+    {
+      "asin": "B0HHNBXPM3",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 99.0,
+      "rank": 77
+    },
+    {
+      "asin": "B0H9Q8GD89",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 32.99,
+      "rank": 78
+    },
+    {
+      "asin": "B0H6GLXVD6",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 9.98,
+      "rank": 79
+    },
+    {
+      "asin": "B0HMG8VQMZ",
+      "category": "electronics",
+      "list": "new-releases",
+      "price": 39.99,
+      "rank": 80
+    },
+    {
+      "asin": "B0HBWF1WWH",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 81
+    },
+    {
+      "asin": "B0HJ2NXXRP",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 82
+    },
+    {
+      "asin": "B0HPGLLVR8",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 83
+    },
+    {
+      "asin": "B0HR4M8Y27",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 84
+    },
+    {
+      "asin": "B0HN1X93B2",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 85
+    },
+    {
+      "asin": "B0HKG1ZFKS",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 86
+    },
+    {
+      "asin": "B0GY4QNRSZ",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 87
+    },
+    {
+      "asin": "B0HSXY4Y4V",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 88
+    },
+    {
+      "asin": "B0H85TLJML",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 89
+    },
+    {
+      "asin": "B0HNCJDYBR",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 90
+    },
+    {
+      "asin": "B0HCC7NVTZ",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 91
+    },
+    {
+      "asin": "B0HM3CSJT8",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 92
+    },
+    {
+      "asin": "B0HPC1JLCQ",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 93
+    },
+    {
+      "asin": "B0HF8DRTC6",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 94
+    },
+    {
+      "asin": "B0HPNQBMJQ",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 95
+    },
+    {
+      "asin": "B0HP9XQ2LW",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 96
+    },
+    {
+      "asin": "B0HFJ7NVPB",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 97
+    },
+    {
+      "asin": "B0HSMSB1HH",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 98
+    },
+    {
+      "asin": "B0HST9XCCV",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 99
+    },
+    {
+      "asin": "B0GX1XCS31",
+      "category": "electronics",
+      "list": "new-releases",
+      "rank": 100
+    },
+    {
+      "asin": "B08KT2Z93D",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 9.97,
+      "rank": 1
+    },
+    {
+      "asin": "B09V7Z4TJG",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 18.9,
+      "rank": 2
+    },
+    {
+      "asin": "B074PVTPBW",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 11.97,
+      "rank": 3
+    },
+    {
+      "asin": "B07L5QGF38",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 9.98,
+      "rank": 4
+    },
+    {
+      "asin": "B0B2RM68G2",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 19.0,
+      "rank": 5
+    },
+    {
+      "asin": "B08BC88KG1",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 24.99,
+      "rank": 6
+    },
+    {
+      "asin": "B0GD6R7CFJ",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 23.0,
+      "rank": 7
+    },
+    {
+      "asin": "B0054LHI5A",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 9.99,
+      "rank": 8
+    },
+    {
+      "asin": "B0DGTMR754",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 19.0,
+      "rank": 9
+    },
+    {
+      "asin": "B07PBXXNCY",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 17.95,
+      "rank": 10
+    },
+    {
+      "asin": "B0BX2TZZWG",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 7.99,
+      "rank": 11
+    },
+    {
+      "asin": "B09QP658PT",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 3.97,
+      "rank": 12
+    },
+    {
+      "asin": "B00U2VQZDS",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 9.97,
+      "rank": 13
+    },
+    {
+      "asin": "B0G1VBDXYF",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 29.45,
+      "rank": 14
+    },
+    {
+      "asin": "B014E2D6BY",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 23.95,
+      "rank": 15
+    },
+    {
+      "asin": "B0DFRL3GHB",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 24.0,
+      "rank": 16
+    },
+    {
+      "asin": "B00NU9MJYS",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 8.16,
+      "rank": 17
+    },
+    {
+      "asin": "B0DPHQRLJC",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 9.98,
+      "rank": 18
+    },
+    {
+      "asin": "B08H3JPH74",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 10.82,
+      "rank": 19
+    },
+    {
+      "asin": "B09541P9WH",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 2.57,
+      "rank": 20
+    },
+    {
+      "asin": "B09542G9ZN",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 3.23,
+      "rank": 21
+    },
+    {
+      "asin": "B01N9SPQHQ",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 24.99,
+      "rank": 22
+    },
+    {
+      "asin": "B0BJS1NVKM",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 9.99,
+      "rank": 23
+    },
+    {
+      "asin": "B0FKGJYFC8",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 18.88,
+      "rank": 24
+    },
+    {
+      "asin": "B0C42HJRBF",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 24.0,
+      "rank": 25
+    },
+    {
+      "asin": "B0GHMZXX8Y",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 19.9,
+      "rank": 26
+    },
+    {
+      "asin": "B07SRRLVQ1",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 8.39,
+      "rank": 27
+    },
+    {
+      "asin": "B0DYTQ5GYQ",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 14.9,
+      "rank": 28
+    },
+    {
+      "asin": "B00T0C9XRK",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 4.97,
+      "rank": 29
+    },
+    {
+      "asin": "B00262227E",
+      "category": "beauty",
+      "list": "bestsellers",
+      "price": 7.39,
+      "rank": 30
+    },
+    {
+      "asin": "B07GB3NVN1",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 31
+    },
+    {
+      "asin": "B0CM2PPNMW",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 32
+    },
+    {
+      "asin": "B0DBF65JYY",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 33
+    },
+    {
+      "asin": "B0148PKYXU",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 34
+    },
+    {
+      "asin": "B09GYRBHBP",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 35
+    },
+    {
+      "asin": "B071914GGL",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 36
+    },
+    {
+      "asin": "B00AINMFAC",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 37
+    },
+    {
+      "asin": "B07GKVBQDG",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 38
+    },
+    {
+      "asin": "B08SNSSTPZ",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 39
+    },
+    {
+      "asin": "B0CL8W1HZQ",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 40
+    },
+    {
+      "asin": "B0967HYR5M",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 41
+    },
+    {
+      "asin": "B0DG1DQ2S7",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 42
+    },
+    {
+      "asin": "B09W18N3GT",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 43
+    },
+    {
+      "asin": "B0FM2CCBS1",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 44
+    },
+    {
+      "asin": "B081KL2QYJ",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 45
+    },
+    {
+      "asin": "B0CLDN4BRM",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 46
+    },
+    {
+      "asin": "B0BRMYHMS5",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 47
+    },
+    {
+      "asin": "B00121UVU0",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 48
+    },
+    {
+      "asin": "B0CMYR1CNK",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 49
+    },
+    {
+      "asin": "B07GGR1N4Y",
+      "category": "beauty",
+      "list": "bestsellers",
+      "rank": 50
+    },
+    {
+      "asin": "B0HTS79T4L",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 3.5,
+      "rank": 1
+    },
+    {
+      "asin": "B0HQC9WHJ6",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 22.0,
+      "rank": 2
+    },
+    {
+      "asin": "B0HHHWSVJH",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 14.99,
+      "rank": 3
+    },
+    {
+      "asin": "B0GMPBCJQR",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 30.0,
+      "rank": 4
+    },
+    {
+      "asin": "B0HG2LW4YF",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 25.0,
+      "rank": 5
+    },
+    {
+      "asin": "B0HKQ4MXMX",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 12.97,
+      "rank": 6
+    },
+    {
+      "asin": "B0HGYDDD96",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 37.97,
+      "rank": 7
+    },
+    {
+      "asin": "B0HM7RYR5P",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 9.99,
+      "rank": 8
+    },
+    {
+      "asin": "B0HDVVDGZW",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 499.99,
+      "rank": 9
+    },
+    {
+      "asin": "B0H41XCRGT",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 13.0,
+      "rank": 10
+    },
+    {
+      "asin": "B0H34FN664",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 79.2,
+      "rank": 11
+    },
+    {
+      "asin": "B0HFTGPNP6",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 9.97,
+      "rank": 12
+    },
+    {
+      "asin": "B0H42W938C",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 12.99,
+      "rank": 13
+    },
+    {
+      "asin": "B0HP9NKV6Y",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 13.99,
+      "rank": 14
+    },
+    {
+      "asin": "B0HQZ3CMKD",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 9.99,
+      "rank": 15
+    },
+    {
+      "asin": "B0HB1J8XGT",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 22.4,
+      "rank": 16
+    },
+    {
+      "asin": "B0HJW7RTBY",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 59.99,
+      "rank": 17
+    },
+    {
+      "asin": "B0HHNWXG45",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 89.99,
+      "rank": 18
+    },
+    {
+      "asin": "B0HPRMP4WN",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 7.99,
+      "rank": 19
+    },
+    {
+      "asin": "B0H3MJYF35",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 9.5,
+      "rank": 20
+    },
+    {
+      "asin": "B0HNRFDFL9",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 14.99,
+      "rank": 21
+    },
+    {
+      "asin": "B0HFP2Y1BH",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 17.99,
+      "rank": 22
+    },
+    {
+      "asin": "B0H4HSX371",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 9.74,
+      "rank": 23
+    },
+    {
+      "asin": "B0HL7TPGJ5",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 24.99,
+      "rank": 24
+    },
+    {
+      "asin": "B0HMYCPLKV",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 8.99,
+      "rank": 25
+    },
+    {
+      "asin": "B0HGLJPFW8",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 8.0,
+      "rank": 26
+    },
+    {
+      "asin": "B0HTMGM6BV",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 36.0,
+      "rank": 27
+    },
+    {
+      "asin": "B0HKL42ZPR",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 10.49,
+      "rank": 28
+    },
+    {
+      "asin": "B0CWRJ7Y1V",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 9.99,
+      "rank": 29
+    },
+    {
+      "asin": "B0HMHPH2CR",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 13.99,
+      "rank": 30
+    },
+    {
+      "asin": "B0HJQZSGRF",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 31
+    },
+    {
+      "asin": "B0FWFC9M7N",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 32
+    },
+    {
+      "asin": "B0HLZ38MD3",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 33
+    },
+    {
+      "asin": "B0HR8PLM5R",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 34
+    },
+    {
+      "asin": "B0HSTR8GWR",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 35
+    },
+    {
+      "asin": "B0HL7VHNR7",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 36
+    },
+    {
+      "asin": "B0HWC54K6T",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 37
+    },
+    {
+      "asin": "B0HKXB624L",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 38
+    },
+    {
+      "asin": "B0HTNSWWLX",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 39
+    },
+    {
+      "asin": "B0HG3H166K",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 40
+    },
+    {
+      "asin": "B0HPSWXDBH",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 41
+    },
+    {
+      "asin": "B09MF7D4XZ",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 42
+    },
+    {
+      "asin": "B0HMRZCWBK",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 43
+    },
+    {
+      "asin": "B0HSCRNR1Q",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 44
+    },
+    {
+      "asin": "B0HKM13L49",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 45
+    },
+    {
+      "asin": "B0HMJT5MSL",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 46
+    },
+    {
+      "asin": "B0HGL7XH1J",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 47
+    },
+    {
+      "asin": "B0HGQDYQDB",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 48
+    },
+    {
+      "asin": "B0HSLPCSYV",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 49
+    },
+    {
+      "asin": "B0HLTG3FNQ",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 50
+    },
+    {
+      "asin": "B0HN4YXYV5",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 9.99,
+      "rank": 51
+    },
+    {
+      "asin": "B0HSSMMDWM",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 59.99,
+      "rank": 52
+    },
+    {
+      "asin": "B0HDZ853N9",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 59.99,
+      "rank": 53
+    },
+    {
+      "asin": "B0HR1RDZSR",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 23.99,
+      "rank": 54
+    },
+    {
+      "asin": "B0HQ458YMD",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 23.6,
+      "rank": 55
+    },
+    {
+      "asin": "B0HKJ6N1YV",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 27.0,
+      "rank": 56
+    },
+    {
+      "asin": "B0CRRZ25MX",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 9.99,
+      "rank": 57
+    },
+    {
+      "asin": "B0GZJBLRS9",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 9.99,
+      "rank": 58
+    },
+    {
+      "asin": "B0HNVRVND4",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 8.98,
+      "rank": 59
+    },
+    {
+      "asin": "B0HPGK6F43",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 9.99,
+      "rank": 60
+    },
+    {
+      "asin": "B0H6QZ5YM9",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 12.59,
+      "rank": 61
+    },
+    {
+      "asin": "B0HF7JY8SM",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 16.99,
+      "rank": 62
+    },
+    {
+      "asin": "B0HVP2MFH9",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 19.99,
+      "rank": 63
+    },
+    {
+      "asin": "B0HLCHBXLC",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 37.0,
+      "rank": 64
+    },
+    {
+      "asin": "B0HMJQSNXQ",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 25.99,
+      "rank": 65
+    },
+    {
+      "asin": "B0HL91QJ2J",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 32.0,
+      "rank": 66
+    },
+    {
+      "asin": "B0HM84DV3K",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 19.99,
+      "rank": 67
+    },
+    {
+      "asin": "B0HV7ZLXMX",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 29.99,
+      "rank": 68
+    },
+    {
+      "asin": "B0HQH587CY",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 32.99,
+      "rank": 69
+    },
+    {
+      "asin": "B0H3W246P7",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 9.99,
+      "rank": 70
+    },
+    {
+      "asin": "B0H42DKCBN",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 19.78,
+      "rank": 71
+    },
+    {
+      "asin": "B0HPF9W9B6",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 9.99,
+      "rank": 72
+    },
+    {
+      "asin": "B0HP8ZP84Y",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 18.99,
+      "rank": 73
+    },
+    {
+      "asin": "B0HQCB63R1",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 81.99,
+      "rank": 74
+    },
+    {
+      "asin": "B0HLMJNT9V",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 12.0,
+      "rank": 75
+    },
+    {
+      "asin": "B0HJRC8KR1",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 6.0,
+      "rank": 76
+    },
+    {
+      "asin": "B0HFNVLM6D",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 17.99,
+      "rank": 77
+    },
+    {
+      "asin": "B0H42QZ8BW",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 78
+    },
+    {
+      "asin": "B0HNCF1D7V",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 22.9,
+      "rank": 79
+    },
+    {
+      "asin": "B0HM7LL6GC",
+      "category": "beauty",
+      "list": "new-releases",
+      "price": 39.99,
+      "rank": 80
+    },
+    {
+      "asin": "B0H9B6PSL7",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 81
+    },
+    {
+      "asin": "B00E8MA13M",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 82
+    },
+    {
+      "asin": "B0HTT9TSFW",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 83
+    },
+    {
+      "asin": "B0HJWJ4J58",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 84
+    },
+    {
+      "asin": "B0HG13XN4C",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 85
+    },
+    {
+      "asin": "B0GZXBLNPW",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 86
+    },
+    {
+      "asin": "B0HJDFL31C",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 87
+    },
+    {
+      "asin": "B0HG2QNP4M",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 88
+    },
+    {
+      "asin": "B0HKJMJY84",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 89
+    },
+    {
+      "asin": "B0HRK2VFCP",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 90
+    },
+    {
+      "asin": "B0H6QYBMK3",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 91
+    },
+    {
+      "asin": "B0HJRGYY2L",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 92
+    },
+    {
+      "asin": "B0G15Y8S87",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 93
+    },
+    {
+      "asin": "B0HPDQT9KR",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 94
+    },
+    {
+      "asin": "B0HHFB3DGK",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 95
+    },
+    {
+      "asin": "B0HN6MYMF1",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 96
+    },
+    {
+      "asin": "B0HJDBVZ7K",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 97
+    },
+    {
+      "asin": "B0H42C8ZC7",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 98
+    },
+    {
+      "asin": "B0HVDVW6ML",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 99
+    },
+    {
+      "asin": "B0HSJDWJJM",
+      "category": "beauty",
+      "list": "new-releases",
+      "rank": 100
+    },
+    {
+      "asin": "B0DMSPF13X",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 19.79,
+      "rank": 1
+    },
+    {
+      "asin": "B0GZ4TC53C",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 8.99,
+      "rank": 2
+    },
+    {
+      "asin": "B07BPZNM9G",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 20.97,
+      "rank": 3
+    },
+    {
+      "asin": "B077Z1R28P",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 9.97,
+      "rank": 4
+    },
+    {
+      "asin": "B003I64OT6",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 8.97,
+      "rank": 5
+    },
+    {
+      "asin": "B0DWGVM7RY",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 6.92,
+      "rank": 6
+    },
+    {
+      "asin": "B08HDJC2JF",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 7.95,
+      "rank": 7
+    },
+    {
+      "asin": "B0FJ2989DS",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 14.99,
+      "rank": 8
+    },
+    {
+      "asin": "B0CYT6D2ZS",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 15.99,
+      "rank": 9
+    },
+    {
+      "asin": "B000FGECAI",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 9.99,
+      "rank": 10
+    },
+    {
+      "asin": "B08FL61CKL",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 16.49,
+      "rank": 11
+    },
+    {
+      "asin": "B0DQJRSZL1",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 12.99,
+      "rank": 12
+    },
+    {
+      "asin": "B08RDHNN9B",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 19.98,
+      "rank": 13
+    },
+    {
+      "asin": "B0DTB2N2D9",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 11.29,
+      "rank": 14
+    },
+    {
+      "asin": "B0BRNZ6FSW",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 17.99,
+      "rank": 15
+    },
+    {
+      "asin": "B0CTWHSSM8",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 29.99,
+      "rank": 16
+    },
+    {
+      "asin": "B00JM5GW10",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 7.99,
+      "rank": 17
+    },
+    {
+      "asin": "B0GRSZ5TDC",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 11.81,
+      "rank": 18
+    },
+    {
+      "asin": "B0B4BX6SY2",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 26.73,
+      "rank": 19
+    },
+    {
+      "asin": "B098PMWSVS",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 16.98,
+      "rank": 20
+    },
+    {
+      "asin": "B084Y3DLFJ",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 17.69,
+      "rank": 21
+    },
+    {
+      "asin": "B00K89KFX0",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 19.97,
+      "rank": 22
+    },
+    {
+      "asin": "B0CHS2VNHC",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 24.99,
+      "rank": 23
+    },
+    {
+      "asin": "B0B21ZM7LJ",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 12.99,
+      "rank": 24
+    },
+    {
+      "asin": "B00E4AMFKK",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 5.34,
+      "rank": 25
+    },
+    {
+      "asin": "B093HBBMPT",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 19.98,
+      "rank": 26
+    },
+    {
+      "asin": "B0FFSSWTB6",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 29.99,
+      "rank": 27
+    },
+    {
+      "asin": "B00IUAAK2A",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 17.99,
+      "rank": 28
+    },
+    {
+      "asin": "B00000IZKX",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 3.59,
+      "rank": 29
+    },
+    {
+      "asin": "B0BFP4VZCP",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 39.99,
+      "rank": 30
+    },
+    {
+      "asin": "B0B7CCHPXK",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 31
+    },
+    {
+      "asin": "B08LQYT546",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 32
+    },
+    {
+      "asin": "B0GD8L8RRS",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 33
+    },
+    {
+      "asin": "B0DTJX2SX4",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 34
+    },
+    {
+      "asin": "B08YWP5QRF",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 35
+    },
+    {
+      "asin": "B0C61Y6JYN",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 36
+    },
+    {
+      "asin": "B0D9HM75PP",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 37
+    },
+    {
+      "asin": "B0F8NMN1YK",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 38
+    },
+    {
+      "asin": "B0FQLK994V",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 39
+    },
+    {
+      "asin": "B0BVNSDG2W",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 40
+    },
+    {
+      "asin": "B0FFLCCZVP",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 41
+    },
+    {
+      "asin": "B007GE75HY",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 42
+    },
+    {
+      "asin": "B0829FT44S",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 43
+    },
+    {
+      "asin": "B00ZRD99C0",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 44
+    },
+    {
+      "asin": "B01N037GIU",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 45
+    },
+    {
+      "asin": "B00WTDXSDM",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 46
+    },
+    {
+      "asin": "B07S6FDHPN",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 47
+    },
+    {
+      "asin": "B0BS73XFT2",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 48
+    },
+    {
+      "asin": "B0DT3P6M5Q",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 49
+    },
+    {
+      "asin": "B00B1Z6EPS",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 50
+    },
+    {
+      "asin": "B084D2XQ9F",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 24.97,
+      "rank": 51
+    },
+    {
+      "asin": "B0FLB3D1M9",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 129.99,
+      "rank": 52
+    },
+    {
+      "asin": "B07M6CDS77",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 22.99,
+      "rank": 53
+    },
+    {
+      "asin": "B00P2SL9YG",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 13.99,
+      "rank": 54
+    },
+    {
+      "asin": "B0DRW6C2RF",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 18.35,
+      "rank": 55
+    },
+    {
+      "asin": "B0GZWZH2L8",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 25.99,
+      "rank": 56
+    },
+    {
+      "asin": "B0D6D6TPQL",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 57
+    },
+    {
+      "asin": "B0DG2VRFV7",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 9.99,
+      "rank": 58
+    },
+    {
+      "asin": "B08FCRF2Q3",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 8.88,
+      "rank": 59
+    },
+    {
+      "asin": "B0H31DQW1Q",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 9.97,
+      "rank": 60
+    },
+    {
+      "asin": "B0B34RZJ3C",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 12.97,
+      "rank": 61
+    },
+    {
+      "asin": "B00000DMF5",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 14.99,
+      "rank": 62
+    },
+    {
+      "asin": "B08JLSR6RN",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 11.1,
+      "rank": 63
+    },
+    {
+      "asin": "B001CJVTLC",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 5.99,
+      "rank": 64
+    },
+    {
+      "asin": "B0CVYK21SN",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 12.56,
+      "rank": 65
+    },
+    {
+      "asin": "B089T7PX27",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 11.24,
+      "rank": 66
+    },
+    {
+      "asin": "B0FL9BFGZ3",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 50.0,
+      "rank": 67
+    },
+    {
+      "asin": "B0DSVTXFNW",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 9.99,
+      "rank": 68
+    },
+    {
+      "asin": "B0FG779YKY",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 16.99,
+      "rank": 69
+    },
+    {
+      "asin": "B08SGH7NKX",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 32.29,
+      "rank": 70
+    },
+    {
+      "asin": "B01MA68J0O",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 14.09,
+      "rank": 71
+    },
+    {
+      "asin": "1338603450",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 17.94,
+      "rank": 72
+    },
+    {
+      "asin": "B09QRXD9H1",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 19.98,
+      "rank": 73
+    },
+    {
+      "asin": "B0G2T44SK9",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 7.82,
+      "rank": 74
+    },
+    {
+      "asin": "B06XNQDR8J",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 75
+    },
+    {
+      "asin": "B083FM3R87",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 9.99,
+      "rank": 76
+    },
+    {
+      "asin": "B0CFBBBSHY",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 16.97,
+      "rank": 77
+    },
+    {
+      "asin": "B0CHX4W2HH",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 19.98,
+      "rank": 78
+    },
+    {
+      "asin": "B0DGWPJ5MW",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 14.39,
+      "rank": 79
+    },
+    {
+      "asin": "B08P29SC84",
+      "category": "toys",
+      "list": "bestsellers",
+      "price": 12.47,
+      "rank": 80
+    },
+    {
+      "asin": "B0GVJDX674",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 81
+    },
+    {
+      "asin": "B07PQFT83F",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 82
+    },
+    {
+      "asin": "B08199W8C1",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 83
+    },
+    {
+      "asin": "B07G2VHPRW",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 84
+    },
+    {
+      "asin": "B07D4T2XKB",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 85
+    },
+    {
+      "asin": "B0BRBMNN93",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 86
+    },
+    {
+      "asin": "B0CCCZSR4W",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 87
+    },
+    {
+      "asin": "B0CX518JYQ",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 88
+    },
+    {
+      "asin": "B0BDQN1SG5",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 89
+    },
+    {
+      "asin": "B09S3ZJJRM",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 90
+    },
+    {
+      "asin": "B0CGRRGY6S",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 91
+    },
+    {
+      "asin": "B0F23BH5QB",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 92
+    },
+    {
+      "asin": "B08CLH6Q5J",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 93
+    },
+    {
+      "asin": "1932188126",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 94
+    },
+    {
+      "asin": "B09JBNHVFZ",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 95
+    },
+    {
+      "asin": "B00NQQTZCO",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 96
+    },
+    {
+      "asin": "B09TDP1HCV",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 97
+    },
+    {
+      "asin": "B0DQCVY1JC",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 98
+    },
+    {
+      "asin": "B0DDLZV8YM",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 99
+    },
+    {
+      "asin": "B08VDDKVL5",
+      "category": "toys",
+      "list": "bestsellers",
+      "rank": 100
+    },
+    {
+      "asin": "B0F6F4W5JW",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 12.99,
+      "rank": 1
+    },
+    {
+      "asin": "B0HM9MSSL1",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 99.99,
+      "rank": 2
+    },
+    {
+      "asin": "B0HHYQP52B",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 3.16,
+      "rank": 3
+    },
+    {
+      "asin": "B0HKMQBFWY",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 14.99,
+      "rank": 4
+    },
+    {
+      "asin": "B0HGGKMNP1",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 45.0,
+      "rank": 5
+    },
+    {
+      "asin": "B0HGTMX8ZF",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 40.0,
+      "rank": 6
+    },
+    {
+      "asin": "B0HJ9Y35W3",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 35.0,
+      "rank": 7
+    },
+    {
+      "asin": "B0HQZJHN1S",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 2.97,
+      "rank": 8
+    },
+    {
+      "asin": "B0HK61TM8S",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 14.99,
+      "rank": 9
+    },
+    {
+      "asin": "B0HHDQB52P",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 49.99,
+      "rank": 10
+    },
+    {
+      "asin": "B0HQC5WZ3N",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 39.98,
+      "rank": 11
+    },
+    {
+      "asin": "B0HSQNR7FY",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 3.71,
+      "rank": 12
+    },
+    {
+      "asin": "B0HDPHG8JH",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 49.99,
+      "rank": 13
+    },
+    {
+      "asin": "B0HS3TQJB9",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 4.28,
+      "rank": 14
+    },
+    {
+      "asin": "B0HHMYRQC7",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 34.99,
+      "rank": 15
+    },
+    {
+      "asin": "B0HJHFL19F",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 25.99,
+      "rank": 16
+    },
+    {
+      "asin": "B0HQ761T1X",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 3.61,
+      "rank": 17
+    },
+    {
+      "asin": "B0HFRKMCZP",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 59.99,
+      "rank": 18
+    },
+    {
+      "asin": "B0HPSG6NLD",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 32.96,
+      "rank": 19
+    },
+    {
+      "asin": "B0HLMWL3C3",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 134.95,
+      "rank": 20
+    },
+    {
+      "asin": "B0HHM7BVZ9",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 36.99,
+      "rank": 21
+    },
+    {
+      "asin": "B0HGFTYW88",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 56.99,
+      "rank": 22
+    },
+    {
+      "asin": "B0HL8RZ9RW",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 29.99,
+      "rank": 23
+    },
+    {
+      "asin": "B0GRKLJNQX",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 3.99,
+      "rank": 24
+    },
+    {
+      "asin": "B0HQP1BLH3",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 46.99,
+      "rank": 25
+    },
+    {
+      "asin": "B0HNMNKXJG",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 44.99,
+      "rank": 26
+    },
+    {
+      "asin": "B0HQJV8LSD",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 129.99,
+      "rank": 27
+    },
+    {
+      "asin": "B0HGXWN8Y8",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 22.99,
+      "rank": 28
+    },
+    {
+      "asin": "B0HRDLBVGY",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 19.97,
+      "rank": 29
+    },
+    {
+      "asin": "B0HTQ6KRCC",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 12.99,
+      "rank": 30
+    },
+    {
+      "asin": "B0HL954J1L",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 31
+    },
+    {
+      "asin": "B0HFTH226D",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 32
+    },
+    {
+      "asin": "B0HS43PGSY",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 33
+    },
+    {
+      "asin": "B0H6LHY89C",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 34
+    },
+    {
+      "asin": "B0HJYCVDB4",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 35
+    },
+    {
+      "asin": "B0GGGM723X",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 36
+    },
+    {
+      "asin": "B0HPJSHN6S",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 37
+    },
+    {
+      "asin": "B0HJBVVTWR",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 38
+    },
+    {
+      "asin": "B0HLDR7RVX",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 39
+    },
+    {
+      "asin": "B0HV3SN4QD",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 40
+    },
+    {
+      "asin": "B0HQSSTW3S",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 41
+    },
+    {
+      "asin": "B0HHHR77D8",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 42
+    },
+    {
+      "asin": "B0HLG13YRF",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 43
+    },
+    {
+      "asin": "B0HQGZQJ43",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 44
+    },
+    {
+      "asin": "B0HLDS69F1",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 45
+    },
+    {
+      "asin": "B0HM424SHB",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 46
+    },
+    {
+      "asin": "B0H9QQKVP9",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 47
+    },
+    {
+      "asin": "B0HTPJ2QFR",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 48
+    },
+    {
+      "asin": "B0HTJSCSK8",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 49
+    },
+    {
+      "asin": "B0HRFKK2F6",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 50
+    },
+    {
+      "asin": "B0HQNJ6X4L",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 24.99,
+      "rank": 51
+    },
+    {
+      "asin": "B0HV4PMC47",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 9.99,
+      "rank": 52
+    },
+    {
+      "asin": "B0HP94BYMB",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 29.99,
+      "rank": 53
+    },
+    {
+      "asin": "B0HRL63ZMC",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 59.99,
+      "rank": 54
+    },
+    {
+      "asin": "B0HP98J9G9",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 24.99,
+      "rank": 55
+    },
+    {
+      "asin": "B0H6JNH7RY",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 5.99,
+      "rank": 56
+    },
+    {
+      "asin": "B0HQQRF16K",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 5.96,
+      "rank": 57
+    },
+    {
+      "asin": "B0HS6YNX3Q",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 87.98,
+      "rank": 58
+    },
+    {
+      "asin": "B0HV7ZQQ8M",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 15.99,
+      "rank": 59
+    },
+    {
+      "asin": "B0HS8MP4GX",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 42.99,
+      "rank": 60
+    },
+    {
+      "asin": "B0HRF31KK5",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 39.99,
+      "rank": 61
+    },
+    {
+      "asin": "B0HLT88KFH",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 64.99,
+      "rank": 62
+    },
+    {
+      "asin": "B0HQMP9L4T",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 16.99,
+      "rank": 63
+    },
+    {
+      "asin": "B0HB62CXN1",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 6.99,
+      "rank": 64
+    },
+    {
+      "asin": "B0GRCDSWKM",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 38.15,
+      "rank": 65
+    },
+    {
+      "asin": "B0HKFZ9KZN",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 9.99,
+      "rank": 66
+    },
+    {
+      "asin": "B0HVJHK2VQ",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 11.99,
+      "rank": 67
+    },
+    {
+      "asin": "B0HPVMDVCH",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 59.99,
+      "rank": 68
+    },
+    {
+      "asin": "B0HV36DV5Z",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 24.99,
+      "rank": 69
+    },
+    {
+      "asin": "B0HGF5LTNT",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 129.99,
+      "rank": 70
+    },
+    {
+      "asin": "B0HSJ5VW52",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 59.99,
+      "rank": 71
+    },
+    {
+      "asin": "B0HWC8P9J1",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 49.99,
+      "rank": 72
+    },
+    {
+      "asin": "B0HJ5CS6KS",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 39.99,
+      "rank": 73
+    },
+    {
+      "asin": "B0H946B4GZ",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 19.99,
+      "rank": 74
+    },
+    {
+      "asin": "B0HQZ6WC6N",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 29.99,
+      "rank": 75
+    },
+    {
+      "asin": "B0H9RR5S87",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 85.99,
+      "rank": 76
+    },
+    {
+      "asin": "B0HS6SNPFP",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 119.99,
+      "rank": 77
+    },
+    {
+      "asin": "B0HJB9CTL7",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 100.0,
+      "rank": 78
+    },
+    {
+      "asin": "B0HKW9X38R",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 29.99,
+      "rank": 79
+    },
+    {
+      "asin": "B0HL73VJWX",
+      "category": "kitchen",
+      "list": "new-releases",
+      "price": 28.99,
+      "rank": 80
+    },
+    {
+      "asin": "B0HRPJBPSY",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 81
+    },
+    {
+      "asin": "B0HMVS1ZGL",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 82
+    },
+    {
+      "asin": "B0HLKVWW3N",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 83
+    },
+    {
+      "asin": "B0HK41LZ25",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 84
+    },
+    {
+      "asin": "B0HRHCR6RZ",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 85
+    },
+    {
+      "asin": "B0HJ7H6TG2",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 86
+    },
+    {
+      "asin": "B0HV3B1NY9",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 87
+    },
+    {
+      "asin": "B0H98XPZMW",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 88
+    },
+    {
+      "asin": "B0HQFNMLHQ",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 89
+    },
+    {
+      "asin": "B0H6X867BG",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 90
+    },
+    {
+      "asin": "B0HQGSV4PY",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 91
+    },
+    {
+      "asin": "B0HSBMQ257",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 92
+    },
+    {
+      "asin": "B0HJYBFC5W",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 93
+    },
+    {
+      "asin": "B0HMD72JCD",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 94
+    },
+    {
+      "asin": "B0HLG4DBP6",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 95
+    },
+    {
+      "asin": "B0HNVR6KZG",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 96
+    },
+    {
+      "asin": "B0HHPYJF13",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 97
+    },
+    {
+      "asin": "B0HQH7Y9LK",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 98
+    },
+    {
+      "asin": "B0HW1G66X8",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 99
+    },
+    {
+      "asin": "B0HJCLMHFB",
+      "category": "kitchen",
+      "list": "new-releases",
+      "rank": 100
+    },
+    {
+      "asin": "B0CP9Z56SW",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 1
+    },
+    {
+      "asin": "B0BQR2BQYZ",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 6.29,
+      "rank": 2
+    },
+    {
+      "asin": "B0DF472VMZ",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 24.99,
+      "rank": 3
+    },
+    {
+      "asin": "B0C59BYVTQ",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 29.98,
+      "rank": 4
+    },
+    {
+      "asin": "B0H4WB5B3G",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 26.99,
+      "rank": 5
+    },
+    {
+      "asin": "B01M16WBW1",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 24.99,
+      "rank": 6
+    },
+    {
+      "asin": "B06X9W2QP2",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 13.22,
+      "rank": 7
+    },
+    {
+      "asin": "B0BFC7WQ6R",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 44.99,
+      "rank": 8
+    },
+    {
+      "asin": "B0CTJGJL2T",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 18.99,
+      "rank": 9
+    },
+    {
+      "asin": "B0C2C9NHZW",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 29.76,
+      "rank": 10
+    },
+    {
+      "asin": "B00FXNAAW2",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 19.99,
+      "rank": 11
+    },
+    {
+      "asin": "B00S93EQUK",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 15.98,
+      "rank": 12
+    },
+    {
+      "asin": "B0F3DQSZKT",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 19.97,
+      "rank": 13
+    },
+    {
+      "asin": "B0DC91H3JK",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 154.99,
+      "rank": 14
+    },
+    {
+      "asin": "B08QRFZ6TH",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 8.95,
+      "rank": 15
+    },
+    {
+      "asin": "B0DZFGTCLR",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 18.99,
+      "rank": 16
+    },
+    {
+      "asin": "B0BPLB81LX",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 19.99,
+      "rank": 17
+    },
+    {
+      "asin": "B0C6FCKQML",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 39.99,
+      "rank": 18
+    },
+    {
+      "asin": "B0C1NNYJGB",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 25.49,
+      "rank": 19
+    },
+    {
+      "asin": "B0DLMX1GP9",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 5.98,
+      "rank": 20
+    },
+    {
+      "asin": "B082314NFL",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 7.89,
+      "rank": 21
+    },
+    {
+      "asin": "B0CWVMNNFV",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 17.97,
+      "rank": 22
+    },
+    {
+      "asin": "B0764HS4SL",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 29.99,
+      "rank": 23
+    },
+    {
+      "asin": "B0BZR6YBHK",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 43.99,
+      "rank": 24
+    },
+    {
+      "asin": "B09GTRVJQM",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 39.98,
+      "rank": 25
+    },
+    {
+      "asin": "B0D5RMVMWF",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 9.99,
+      "rank": 26
+    },
+    {
+      "asin": "B0H1YJM5W8",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 24.0,
+      "rank": 27
+    },
+    {
+      "asin": "B003OAJGJO",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 31.99,
+      "rank": 28
+    },
+    {
+      "asin": "B0CWCPZNKQ",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 19.99,
+      "rank": 29
+    },
+    {
+      "asin": "B0GVM8N2CK",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 9.97,
+      "rank": 30
+    },
+    {
+      "asin": "B0016HF5GK",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 31
+    },
+    {
+      "asin": "B08CRPWQHB",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 32
+    },
+    {
+      "asin": "B0DR9PMK1W",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 33
+    },
+    {
+      "asin": "B08616PS69",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 34
+    },
+    {
+      "asin": "B09B2SBHQK",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 35
+    },
+    {
+      "asin": "B09715G57M",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 36
+    },
+    {
+      "asin": "B0113UZJE2",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 37
+    },
+    {
+      "asin": "B0DTQ34TKQ",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 38
+    },
+    {
+      "asin": "B07D5DN269",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 39
+    },
+    {
+      "asin": "B07V6M4MSN",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 40
+    },
+    {
+      "asin": "B0CFGYFCYL",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 41
+    },
+    {
+      "asin": "B0D3ZBFMW6",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 42
+    },
+    {
+      "asin": "B00NX0WXQI",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 43
+    },
+    {
+      "asin": "B0FH6YL3XC",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 44
+    },
+    {
+      "asin": "B07P8ZJXW7",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 45
+    },
+    {
+      "asin": "B01LYNW421",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 46
+    },
+    {
+      "asin": "B073H8STZ7",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 47
+    },
+    {
+      "asin": "B0CFLS7VHR",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 48
+    },
+    {
+      "asin": "B0157T2ENY",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 49
+    },
+    {
+      "asin": "B0D4LNZJ5K",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 50
+    },
+    {
+      "asin": "B0C4Z6SKCS",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 2.43,
+      "rank": 51
+    },
+    {
+      "asin": "B06X9NQ8GX",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 8.6,
+      "rank": 52
+    },
+    {
+      "asin": "B088BZTYFP",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 24.74,
+      "rank": 53
+    },
+    {
+      "asin": "B09BDGQYW5",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 29.99,
+      "rank": 54
+    },
+    {
+      "asin": "B0CYJBB2JQ",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 24.98,
+      "rank": 55
+    },
+    {
+      "asin": "B0DKT9ZGW3",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 139.99,
+      "rank": 56
+    },
+    {
+      "asin": "B08PP48979",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 23.69,
+      "rank": 57
+    },
+    {
+      "asin": "B0D3D5LKG9",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 39.99,
+      "rank": 58
+    },
+    {
+      "asin": "B07FPQZG6V",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 11.98,
+      "rank": 59
+    },
+    {
+      "asin": "B0CPLVLFK2",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 35.99,
+      "rank": 60
+    },
+    {
+      "asin": "B0C3FTCYZL",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 14.97,
+      "rank": 61
+    },
+    {
+      "asin": "B0CSFJR66V",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 14.99,
+      "rank": 62
+    },
+    {
+      "asin": "B0D3W6XGLR",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 19.99,
+      "rank": 63
+    },
+    {
+      "asin": "B087JJ3M15",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 6.97,
+      "rank": 64
+    },
+    {
+      "asin": "B0DZF2ZM19",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 59.99,
+      "rank": 65
+    },
+    {
+      "asin": "B00E4GACB8",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 10.89,
+      "rank": 66
+    },
+    {
+      "asin": "B0FXGK76DF",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 29.85,
+      "rank": 67
+    },
+    {
+      "asin": "B08DTH86Q2",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 28.39,
+      "rank": 68
+    },
+    {
+      "asin": "B0CHGFG64S",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 8.99,
+      "rank": 69
+    },
+    {
+      "asin": "B0B2P1126K",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 7.99,
+      "rank": 70
+    },
+    {
+      "asin": "B00JH98GR4",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 124.99,
+      "rank": 71
+    },
+    {
+      "asin": "B0D62WVRQH",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 21.59,
+      "rank": 72
+    },
+    {
+      "asin": "B00OCGUG02",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 14.1,
+      "rank": 73
+    },
+    {
+      "asin": "B01NBNDC1T",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 16.89,
+      "rank": 74
+    },
+    {
+      "asin": "B082KP92DF",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 6.99,
+      "rank": 75
+    },
+    {
+      "asin": "B07QVWJ6VN",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 7.99,
+      "rank": 76
+    },
+    {
+      "asin": "B0BWR49R77",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 5.99,
+      "rank": 77
+    },
+    {
+      "asin": "B07XXSYLL8",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 13.99,
+      "rank": 78
+    },
+    {
+      "asin": "B07S3R6MKJ",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 4.99,
+      "rank": 79
+    },
+    {
+      "asin": "B01IE7P2VW",
+      "category": "home",
+      "list": "bestsellers",
+      "price": 9.99,
+      "rank": 80
+    },
+    {
+      "asin": "B00G2XGC88",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 81
+    },
+    {
+      "asin": "B09NQGXJ5C",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 82
+    },
+    {
+      "asin": "B0BZSCS613",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 83
+    },
+    {
+      "asin": "B0BJV68C17",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 84
+    },
+    {
+      "asin": "B07PFYT8MC",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 85
+    },
+    {
+      "asin": "B08NJ6VF9T",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 86
+    },
+    {
+      "asin": "B07VVK39F7",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 87
+    },
+    {
+      "asin": "B0BQHV84H6",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 88
+    },
+    {
+      "asin": "B08KXKVT4K",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 89
+    },
+    {
+      "asin": "B07YP2VH4B",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 90
+    },
+    {
+      "asin": "B0CGLP3QSF",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 91
+    },
+    {
+      "asin": "B081YQBPSS",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 92
+    },
+    {
+      "asin": "B0G67239QQ",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 93
+    },
+    {
+      "asin": "B0D3LM83KH",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 94
+    },
+    {
+      "asin": "B0DG92NWYG",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 95
+    },
+    {
+      "asin": "B06XH2ZDTM",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 96
+    },
+    {
+      "asin": "B0FK1MWXCW",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 97
+    },
+    {
+      "asin": "B0FMTSRKYL",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 98
+    },
+    {
+      "asin": "B07PCQKTCN",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 99
+    },
+    {
+      "asin": "B097RG67QB",
+      "category": "home",
+      "list": "bestsellers",
+      "rank": 100
+    },
+    {
+      "asin": "B0F354MWSL",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 24.98,
+      "rank": 1
+    },
+    {
+      "asin": "B0C3ZTKRGX",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 19.99,
+      "rank": 2
+    },
+    {
+      "asin": "B0DDL1FC2J",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 13.99,
+      "rank": 3
+    },
+    {
+      "asin": "B0GPSKQN1D",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 34.99,
+      "rank": 4
+    },
+    {
+      "asin": "B01LR5RG08",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 8.5,
+      "rank": 5
+    },
+    {
+      "asin": "B0DCFMYLYD",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 19.99,
+      "rank": 6
+    },
+    {
+      "asin": "B0DHT5XZR1",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 19.59,
+      "rank": 7
+    },
+    {
+      "asin": "B0CG65PYBV",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 25.99,
+      "rank": 8
+    },
+    {
+      "asin": "B0DYC1CMZR",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 23.99,
+      "rank": 9
+    },
+    {
+      "asin": "B0007ZF4OA",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 25.6,
+      "rank": 10
+    },
+    {
+      "asin": "B0DPN7QZ9R",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 52.99,
+      "rank": 11
+    },
+    {
+      "asin": "B0BZ8MB4KM",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 29.99,
+      "rank": 12
+    },
+    {
+      "asin": "B0FG7WXNP3",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 16.99,
+      "rank": 13
+    },
+    {
+      "asin": "B0GWCV8Q17",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 31.1,
+      "rank": 14
+    },
+    {
+      "asin": "B07S1BNNYD",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 14.99,
+      "rank": 15
+    },
+    {
+      "asin": "B00D7H9LIA",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 7.48,
+      "rank": 16
+    },
+    {
+      "asin": "B0HHB2J95F",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 19.99,
+      "rank": 17
+    },
+    {
+      "asin": "B08D66HCXW",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 17.99,
+      "rank": 18
+    },
+    {
+      "asin": "B004R1J464",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 11.99,
+      "rank": 19
+    },
+    {
+      "asin": "B09FFQN924",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 39.99,
+      "rank": 20
+    },
+    {
+      "asin": "B0FNNCKC3J",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 17.99,
+      "rank": 21
+    },
+    {
+      "asin": "B0GTMTZF3V",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 89.99,
+      "rank": 22
+    },
+    {
+      "asin": "B08C81Y6DG",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 12.94,
+      "rank": 23
+    },
+    {
+      "asin": "B0BMHZC8PD",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 19.99,
+      "rank": 24
+    },
+    {
+      "asin": "B0FM7SQGN7",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 12.12,
+      "rank": 25
+    },
+    {
+      "asin": "B0B4KK73NB",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 24.99,
+      "rank": 26
+    },
+    {
+      "asin": "B09MKSCYY6",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 99.99,
+      "rank": 27
+    },
+    {
+      "asin": "B0929CZSL2",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 14.99,
+      "rank": 28
+    },
+    {
+      "asin": "B01AAH8CMA",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 39.1,
+      "rank": 29
+    },
+    {
+      "asin": "B01LP0U5X0",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 19.56,
+      "rank": 30
+    },
+    {
+      "asin": "B0B5F9SZW7",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 31
+    },
+    {
+      "asin": "B0869HGSVL",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 32
+    },
+    {
+      "asin": "B0F34VVHPK",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 33
+    },
+    {
+      "asin": "B0FKLYKC9N",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 34
+    },
+    {
+      "asin": "B0FTZTFVPQ",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 35
+    },
+    {
+      "asin": "B075LXP47V",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 36
+    },
+    {
+      "asin": "B09LSJ5GJ1",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 37
+    },
+    {
+      "asin": "B07T7HJMRT",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 38
+    },
+    {
+      "asin": "B08MY13HYC",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 39
+    },
+    {
+      "asin": "B0D6RRQCYT",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 40
+    },
+    {
+      "asin": "B0HKCHDPQR",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 41
+    },
+    {
+      "asin": "B0H9Z71PJK",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 42
+    },
+    {
+      "asin": "B0H48RXWRF",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 43
+    },
+    {
+      "asin": "B0CRCJY6YH",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 44
+    },
+    {
+      "asin": "B0G59RG7C5",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 45
+    },
+    {
+      "asin": "B07PP4NQHP",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 46
+    },
+    {
+      "asin": "B0DVMHN3YS",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 47
+    },
+    {
+      "asin": "B0C54ZH8WW",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 48
+    },
+    {
+      "asin": "B0FGQF8DG7",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 49
+    },
+    {
+      "asin": "B072M25LW9",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 50
+    },
+    {
+      "asin": "B01AVDVHTI",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 9.98,
+      "rank": 51
+    },
+    {
+      "asin": "B0CCYMV1T1",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 34.19,
+      "rank": 52
+    },
+    {
+      "asin": "B0G4R8LQYJ",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 9.99,
+      "rank": 53
+    },
+    {
+      "asin": "B0GQ95SDG9",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 10.99,
+      "rank": 54
+    },
+    {
+      "asin": "B07BB3VQ42",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 14.95,
+      "rank": 55
+    },
+    {
+      "asin": "B01HLV5HR6",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 23.99,
+      "rank": 56
+    },
+    {
+      "asin": "B09CXZSJGV",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 29.99,
+      "rank": 57
+    },
+    {
+      "asin": "B08DLXZKF7",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 9.99,
+      "rank": 58
+    },
+    {
+      "asin": "B09DF9NWC7",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 8.99,
+      "rank": 59
+    },
+    {
+      "asin": "B0BDGLMQP1",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 60
+    },
+    {
+      "asin": "B0CRL3Y11H",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 99.99,
+      "rank": 61
+    },
+    {
+      "asin": "B07MW2R64Z",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 23.98,
+      "rank": 62
+    },
+    {
+      "asin": "B07J33BF7V",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 19.59,
+      "rank": 63
+    },
+    {
+      "asin": "B0B9T4KCV7",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 15.97,
+      "rank": 64
+    },
+    {
+      "asin": "B0B5H6XXNH",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 9.99,
+      "rank": 65
+    },
+    {
+      "asin": "B0DY2SWV16",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 203.0,
+      "rank": 66
+    },
+    {
+      "asin": "B08QSL9XQW",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 19.99,
+      "rank": 67
+    },
+    {
+      "asin": "B07KQP1X5T",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 13.95,
+      "rank": 68
+    },
+    {
+      "asin": "B005FEGYCO",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 9.99,
+      "rank": 69
+    },
+    {
+      "asin": "B000XFW6OU",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 25.95,
+      "rank": 70
+    },
+    {
+      "asin": "B0CHJW2DD5",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 12.09,
+      "rank": 71
+    },
+    {
+      "asin": "B0731FCS7T",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 39.66,
+      "rank": 72
+    },
+    {
+      "asin": "B0FKJSLQZK",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 18.99,
+      "rank": 73
+    },
+    {
+      "asin": "B07CTXRKH8",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 6.97,
+      "rank": 74
+    },
+    {
+      "asin": "B0GVPG93SH",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 23.98,
+      "rank": 75
+    },
+    {
+      "asin": "B0778XLHH9",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 17.25,
+      "rank": 76
+    },
+    {
+      "asin": "B0GH5H2F3S",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 30.0,
+      "rank": 77
+    },
+    {
+      "asin": "B0DR9NZMYJ",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 35.0,
+      "rank": 78
+    },
+    {
+      "asin": "B0CB9CP11H",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 10.99,
+      "rank": 79
+    },
+    {
+      "asin": "B0FM7X66CG",
+      "category": "sports",
+      "list": "bestsellers",
+      "price": 19.99,
+      "rank": 80
+    },
+    {
+      "asin": "B0C5M1YDKQ",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 81
+    },
+    {
+      "asin": "B07ZBLLP6N",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 82
+    },
+    {
+      "asin": "B09QNRJ8XV",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 83
+    },
+    {
+      "asin": "B0FKBG82MJ",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 84
+    },
+    {
+      "asin": "B0HHHHG1SP",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 85
+    },
+    {
+      "asin": "B0B2TRLMHC",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 86
+    },
+    {
+      "asin": "B0GGLS9NQV",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 87
+    },
+    {
+      "asin": "B0HFZKWVWB",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 88
+    },
+    {
+      "asin": "B0D343X9V2",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 89
+    },
+    {
+      "asin": "B0C1XKQZRZ",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 90
+    },
+    {
+      "asin": "B0G99KZT8L",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 91
+    },
+    {
+      "asin": "B09MDTL3G1",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 92
+    },
+    {
+      "asin": "B0DJWN9GJW",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 93
+    },
+    {
+      "asin": "B07H9PDL2Y",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 94
+    },
+    {
+      "asin": "B09C2KFLC5",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 95
+    },
+    {
+      "asin": "B0HH8RYRJQ",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 96
+    },
+    {
+      "asin": "B0CJGWH5BB",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 97
+    },
+    {
+      "asin": "B088DH43FZ",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 98
+    },
+    {
+      "asin": "B098KJMMGC",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 99
+    },
+    {
+      "asin": "B0G954YDDM",
+      "category": "sports",
+      "list": "bestsellers",
+      "rank": 100
+    },
+    {
+      "asin": "B004D9XYWU",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 42.95,
+      "rank": 1
+    },
+    {
+      "asin": "B000NMI7RI",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 13.19,
+      "rank": 2
+    },
+    {
+      "asin": "B005CUK20Q",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 26.12,
+      "rank": 3
+    },
+    {
+      "asin": "B01965DYYS",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 24.05,
+      "rank": 4
+    },
+    {
+      "asin": "B0029JXPHA",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 12.72,
+      "rank": 5
+    },
+    {
+      "asin": "B001HXI0V0",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 40.49,
+      "rank": 6
+    },
+    {
+      "asin": "B001IZHU54",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 25.54,
+      "rank": 7
+    },
+    {
+      "asin": "B005CUKXSM",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 28.99,
+      "rank": 8
+    },
+    {
+      "asin": "B0029JE7RC",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 39.98,
+      "rank": 9
+    },
+    {
+      "asin": "B00GZG2YMK",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 19.0,
+      "rank": 10
+    },
+    {
+      "asin": "B0029JI9OE",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 39.8,
+      "rank": 11
+    },
+    {
+      "asin": "B00KGQOGC6",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 12.95,
+      "rank": 12
+    },
+    {
+      "asin": "B0029JFOVK",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 39.98,
+      "rank": 13
+    },
+    {
+      "asin": "B000SR5KQE",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 3.0,
+      "rank": 14
+    },
+    {
+      "asin": "B002JANPDI",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 35.0,
+      "rank": 15
+    },
+    {
+      "asin": "B000V9EIJY",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 39.98,
+      "rank": 16
+    },
+    {
+      "asin": "B001EPQDLK",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 5.59,
+      "rank": 17
+    },
+    {
+      "asin": "B0029JHH4W",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 40.0,
+      "rank": 18
+    },
+    {
+      "asin": "B000WL167S",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 20.84,
+      "rank": 19
+    },
+    {
+      "asin": "B001IZE7UU",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 31.7,
+      "rank": 20
+    },
+    {
+      "asin": "B01BLAVYDY",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 2.99,
+      "rank": 21
+    },
+    {
+      "asin": "B0029JFW8U",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 31.79,
+      "rank": 22
+    },
+    {
+      "asin": "B000IXSN6W",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 35.99,
+      "rank": 23
+    },
+    {
+      "asin": "B0060455DW",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 24.99,
+      "rank": 24
+    },
+    {
+      "asin": "B000WKZPPS",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 23.4,
+      "rank": 25
+    },
+    {
+      "asin": "B000IXSNEO",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 14.95,
+      "rank": 26
+    },
+    {
+      "asin": "B0029J6KQS",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 44.26,
+      "rank": 27
+    },
+    {
+      "asin": "B000PYB7U8",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 3.79,
+      "rank": 28
+    },
+    {
+      "asin": "B0D14WRVY9",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 40.03,
+      "rank": 29
+    },
+    {
+      "asin": "B01JIECATC",
+      "category": "candy",
+      "list": "bestsellers",
+      "price": 14.99,
+      "rank": 30
+    },
+    {
+      "asin": "B005CUMJUC",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 31
+    },
+    {
+      "asin": "B0029JU0ZU",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 32
+    },
+    {
+      "asin": "B005K5GS9M",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 33
+    },
+    {
+      "asin": "B000WKZPSK",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 34
+    },
+    {
+      "asin": "B000F8GWRM",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 35
+    },
+    {
+      "asin": "B004SKKL20",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 36
+    },
+    {
+      "asin": "B00NQVIQWO",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 37
+    },
+    {
+      "asin": "B0007WGV54",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 38
+    },
+    {
+      "asin": "B0D14WLCSL",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 39
+    },
+    {
+      "asin": "B0014GP4F0",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 40
+    },
+    {
+      "asin": "B0D14W7PN9",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 41
+    },
+    {
+      "asin": "B004SKITGU",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 42
+    },
+    {
+      "asin": "B00NUW6GQW",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 43
+    },
+    {
+      "asin": "B00N0OXU78",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 44
+    },
+    {
+      "asin": "B0088QACTC",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 45
+    },
+    {
+      "asin": "B014MHIFWQ",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 46
+    },
+    {
+      "asin": "B000RGZ8Y0",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 47
+    },
+    {
+      "asin": "B0064KQZNQ",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 48
+    },
+    {
+      "asin": "B007BOAR2Y",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 49
+    },
+    {
+      "asin": "B003SO4NH6",
+      "category": "candy",
+      "list": "bestsellers",
+      "rank": 50
+    }
+  ],
+  "when": "20261224T225930Z"
+}
