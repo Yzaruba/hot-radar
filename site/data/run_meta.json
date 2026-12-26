@@ -1,13 +1,18 @@
 {
   "data_changed": true,
-  "duplicate_count": 55,
-  "duration_seconds": 1166.4,
-  "finished_at": "2026-12-25T23:19:04Z",
+  "duplicate_count": 57,
+  "duration_seconds": 369.4,
+  "finished_at": "2026-12-26T06:04:44Z",
   "force": false,
   "fresh_pairs": [
+    "bestsellers:anime",
     "bestsellers:beauty",
+    "bestsellers:candy",
+    "bestsellers:electronics",
     "bestsellers:home",
+    "bestsellers:kitchen",
     "bestsellers:manga",
+    "bestsellers:plush",
     "bestsellers:sports",
     "bestsellers:tcg",
     "bestsellers:toys",
@@ -19,18 +24,12 @@
     "new-releases:sports",
     "new-releases:toys"
   ],
-  "product_count": 755,
-  "run_id": "51860857527",
+  "product_count": 783,
+  "run_id": "51906002619",
   "skipped_reason": null,
-  "source_commit": "d86f0774d0bf9e8a56853c3f75c8503685282d8c",
-  "stale_pairs": [
-    "bestsellers:anime",
-    "bestsellers:candy",
-    "bestsellers:electronics",
-    "bestsellers:kitchen",
-    "bestsellers:plush"
-  ],
-  "started_at": "2026-12-25T22:59:38Z",
+  "source_commit": "35fa379a6513e03e1b48dc4e038306c0dbecb535",
+  "stale_pairs": [],
+  "started_at": "2026-12-26T05:58:34Z",
   "trigger": "schedule",
-  "unique_asin_count": 755
+  "unique_asin_count": 783
 }
