@@ -1,0 +1,15 @@
+{
+  "asin": "B0HQC9WHJ6",
+  "error_code": "bot_check_page",
+  "expires_at": "2027-01-05T10:01:31Z",
+  "fetched_at": "2026-12-29T10:01:31Z",
+  "provider": "amazon_page",
+  "rating": null,
+  "sample_count": 0,
+  "schema_version": "review_summary.v1",
+  "source_url": "https://www.amazon.com/dp/B0HQC9WHJ6",
+  "star_distribution_sample": null,
+  "status": "unavailable",
+  "summary_zh": null,
+  "total_review_count": null
+}
